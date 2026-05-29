@@ -1,0 +1,7 @@
+fastapi>=0.115
+uvicorn[standard]>=0.32
+anthropic>=0.92
+pydantic>=2.9
+jinja2>=3.1
+python-multipart>=0.0.9
+slowapi>=0.1.9

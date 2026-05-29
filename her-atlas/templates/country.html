@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {% include "_head_common.html" %}
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ meta_description }}" />
+  <link rel="canonical" href="{{ canonical_url }}" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Her Atlas" />
+  <meta property="og:title" content="{{ og_title }}" />
+  <meta property="og:description" content="{{ meta_description }}" />
+  <meta property="og:url" content="{{ canonical_url }}" />
+  <meta property="og:image" content="{{ og_image }}" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{{ og_title }}" />
+  <meta name="twitter:description" content="{{ meta_description }}" />
+  <meta name="twitter:image" content="{{ og_image }}" />
+
+  <script type="application/ld+json">{{ jsonld | safe }}</script>
+</head>
+<body class="bg-paper text-ink font-text">
+
+  <a href="#main" class="sr-only-focusable">Skip to content</a>
+
+  <!-- HEADER ==================================================== -->
+  <header class="px-4 sm:px-6 pt-6 sm:pt-8">
+    <div class="max-w-3xl mx-auto flex items-center justify-between gap-4">
+      <a href="/" class="no-underline" aria-label="Her Atlas — home">
+        <span class="font-display" style="font-family:'Cormorant Garamond',Georgia,serif; font-size:1.6rem; line-height:1;">
+          <em style="font-style:italic; font-weight:400; color:#D4537E;">Her</em><strong style="font-weight:600; color:#1A1A1A;">Atlas</strong>
+        </span>
+      </a>
+      <a href="/" class="text-sm text-subt hover:text-ink transition no-underline tap inline-flex items-center">All destinations</a>
+    </div>
+  </header>
+
+  <main id="main" class="px-4 sm:px-6 pb-20">
+    <div class="max-w-3xl mx-auto">
+
+      <!-- Breadcrumb -->
+      <nav aria-label="Breadcrumb" class="mt-6 text-xs text-subt">
+        <a href="/" class="hover:text-ink transition">Home</a>
+        <span aria-hidden="true" class="mx-1">›</span>
+        <span aria-current="page" class="text-ink">{{ country_name }}</span>
+      </nav>
+
+      <!-- Title + intro -->
+      <h1 class="mt-4 font-display display text-3xl sm:text-4xl md:text-5xl font-semibold text-balance">{{ country_name }}: safety for women travellers</h1>
+      <p class="mt-5 text-base sm:text-lg text-subt leading-relaxed subdisplay">{{ intro }}</p>
+
+      <p class="mt-5 text-xs text-subt leading-relaxed">
+        Last verified {{ generated_human }} · sourced from embassy advisories, local women's organisations and published data.
+        <a href="/about" class="underline hover:text-ink transition">How this is built</a>.
+      </p>
+      <div class="mt-4 rounded-2xl bg-tint border border-hairline px-4 py-3 text-xs text-subt leading-relaxed" role="note">
+        <strong class="text-ink">Guide only.</strong> Briefings are AI-generated and web-sourced, not individually human-reviewed. Verify the highest-stakes items
+        (anything tagged prison or death) with your government's official travel advisory and the destination's embassy before you travel.
+      </div>
+
+      <!-- Top 5 -->
+      {% if top5 %}
+      <section class="mt-10 top5-card" aria-labelledby="top5-heading">
+        <h2 id="top5-heading" class="font-display display text-2xl sm:text-3xl font-semibold text-ink mb-1">Top 5 — must know</h2>
+        <p class="text-sm text-subt mb-4 sm:mb-5">Highest-stakes items, across all sections.</p>
+        <ol class="list-none">
+          {% for it in top5 %}
+          <li class="flex gap-4 py-3 sm:py-4 border-b border-amber-200/60 last:border-b-0">
+            <span class="top5-num" aria-hidden="true">{{ loop.index }}</span>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center gap-2 flex-wrap mb-1">
+                <span class="pill {{ it.sev_class }}">{{ it.sev_label }}</span>
+                <span class="text-[11px] uppercase tracking-wider text-amber-900/70 font-semibold">{{ it.section_title }}</span>
+                {% if it.locals_dont_know %}<span class="pill pill-gotcha">Hidden gotcha</span>{% endif %}
+              </div>
+              <h3 class="font-display subdisplay text-base sm:text-lg font-semibold text-ink leading-snug">{{ it.title }}</h3>
+              <p class="mt-1 text-ink/75 text-sm leading-relaxed">{{ it.description }}</p>
+            </div>
+          </li>
+          {% endfor %}
+        </ol>
+      </section>
+      {% endif %}
+
+      <!-- Sections -->
+      {% for s in sections %}
+      <section class="area-section" aria-labelledby="sec-{{ s.key }}">
+        <h2 id="sec-{{ s.key }}" class="font-display subdisplay text-2xl sm:text-3xl font-semibold text-ink leading-tight">{{ s.title }}</h2>
+        {% if s.blurb %}<p class="text-sm text-subt mt-1">{{ s.blurb }}</p>{% endif %}
+
+        {% if s.key == 'period_contraception' %}
+        <p class="mt-3 text-sm text-ink/80 rounded-xl bg-tint border border-hairline px-4 py-3 leading-relaxed">
+          <strong>On abortion:</strong> deliberately out of scope here — the rules change quickly and depend on personal medical factors.
+          Speak to a clinic or a reproductive-rights helpline before you travel.
+        </p>
+        {% endif %}
+
+        <div class="space-y-3 mt-4">
+          {% for it in s.cards %}
+          <article class="item-card px-4 sm:px-5 py-4">
+            <div class="flex items-center gap-2 flex-wrap mb-2">
+              <span class="pill {{ it.sev_class }}">{{ it.sev_label }}</span>
+              {% if it.locals_dont_know %}<span class="pill pill-gotcha">Hidden gotcha</span>{% endif %}
+            </div>
+            <h3 class="font-display subdisplay text-[17px] sm:text-lg font-semibold text-ink leading-snug">{{ it.title }}</h3>
+            <p class="mt-2 text-ink/80 text-[15px] leading-relaxed">{{ it.description }}</p>
+            {% if it.source_url %}
+            <a class="source mt-3 text-xs text-subt hover:text-ink truncate max-w-full inline-flex items-center gap-1.5 transition" href="{{ it.source_url }}" target="_blank" rel="noopener noreferrer nofollow">
+              <svg class="w-3 h-3 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+              </svg>
+              <span class="truncate">{{ it.source_host }}</span>
+            </a>
+            {% endif %}
+          </article>
+          {% endfor %}
+        </div>
+      </section>
+      {% endfor %}
+
+      <!-- Report an error -->
+      <section class="mt-14">
+        <details class="max-w-xl mx-auto rounded-2xl border border-hairline bg-tint px-5 py-4">
+          <summary class="cursor-pointer text-sm font-semibold text-ink list-none flex items-center justify-between gap-3 tap">
+            <span>Spotted something out of date or wrong? Report it</span>
+            <span aria-hidden="true" class="text-subt text-lg leading-none">＋</span>
+          </summary>
+          <form method="post" action="/api/report" class="mt-4">
+            <input type="hidden" name="country" value="{{ country_code }}" />
+            <label class="block text-xs font-semibold uppercase tracking-widest text-subt mb-2" for="report-msg">What's wrong?</label>
+            <textarea id="report-msg" name="message" required rows="3" maxlength="2000"
+                      class="block w-full rounded-xl border border-hairline bg-white px-3 py-2 text-sm text-ink focus:outline-none focus:ring-2 focus:ring-ink/15"
+                      placeholder="e.g. the rule on this changed in 2026…"></textarea>
+            <button type="submit" class="mt-3 inline-flex items-center justify-center rounded-full bg-ink text-paper px-5 py-2.5 tap text-sm font-semibold hover:opacity-90 transition">Send report</button>
+          </form>
+        </details>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="bg-tint mt-10">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-8 pb-safe text-xs text-subt leading-relaxed border-t border-hairline">
+      <p>
+        Her Atlas — field intelligence for women travelling. Guide only; verify legal questions with the destination country's
+        embassy or your government's official travel advisory before you travel. <a href="/about" class="underline hover:text-ink transition">How this is built</a>.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

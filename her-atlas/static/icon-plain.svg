@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 84" role="img" aria-label="Her Atlas">
+  <rect x="0" y="0" width="84" height="84" rx="18" fill="#1A1A1A"/>
+  <text x="42" y="64"
+        font-family="'Cormorant Garamond', 'Cormorant Infant', 'Cormorant', Georgia, 'Times New Roman', serif"
+        font-size="72" font-weight="500" text-anchor="middle" fill="#FFFFFF">A</text>
+</svg>

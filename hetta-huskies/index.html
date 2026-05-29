@@ -1,0 +1,1506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===================== GOOGLE ANALYTICS (GA4 / Google tag) =====================
+       1) Put your GA4 Measurement ID in GA4_ID below (looks like G-XXXXXXXXXX).
+       2) Leave it '' to keep analytics fully OFF (no requests, no cookies) until ready.
+       3) Consent Mode v2 defaults to DENIED (EEA-compliant); the cookie banner grants it.
+       For Google Search Console verification, uncomment the meta tag below and paste the token.
+  -->
+  <!-- <meta name="google-site-verification" content="PASTE_GSC_TOKEN_HERE" /> -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    var GA4_ID = ''; /* <-- set to 'G-XXXXXXXXXX' when ready, then analytics + consent go live */
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied',
+      ad_personalization: 'denied', analytics_storage: 'denied',
+      wait_for_update: 500
+    });
+    try {
+      if (localStorage.getItem('hh_consent') === 'granted') {
+        gtag('consent', 'update', { analytics_storage: 'granted', ad_user_data: 'granted' });
+      }
+    } catch (e) {}
+    if (GA4_ID) {
+      var gs = document.createElement('script');
+      gs.async = true; gs.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA4_ID;
+      document.head.appendChild(gs);
+      gtag('js', new Date());
+      gtag('config', GA4_ID, { anonymize_ip: true });
+    }
+  </script>
+  <!-- =============================================================================== -->
+  <meta name="description" content="Award-winning husky safaris 200 km inside the Arctic Circle — day tours, multi-day expeditions and aurora sled rides with 200+ sled dogs in Hetta, Finnish Lapland." />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta http-equiv="Content-Security-Policy" content="frame-ancestors 'none'" />
+  <title>Hetta Huskies — Husky Safaris in Finnish Lapland · Run with the Wild</title>
+  <link rel="canonical" href="https://www.hettahuskies.com/" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#003082" />
+  <meta name="author" content="Hetta Huskies — CAPE Lapland Oy" />
+  <meta name="geo.region" content="FI-LL" />
+  <meta name="geo.placename" content="Hetta, Enontekiö, Finnish Lapland" />
+  <meta name="geo.position" content="68.3853;23.8996" />
+  <meta name="ICBM" content="68.3853, 23.8996" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Hetta Huskies" />
+  <meta property="og:title" content="Hetta Huskies — Husky Safaris in Finnish Lapland" />
+  <meta property="og:description" content="Award-winning husky safaris 200 km inside the Arctic Circle — day tours, multi-day expeditions and aurora sled rides with 200+ sled dogs in Hetta, Finnish Lapland." />
+  <meta property="og:url" content="https://www.hettahuskies.com/" />
+  <meta property="og:image" content="https://www.hettahuskies.com/assets/img/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="A Hetta Huskies sled-dog team running across the snow in Finnish Lapland" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:locale:alternate" content="de_DE" />
+  <meta property="og:locale:alternate" content="fi_FI" />
+  <meta property="og:locale:alternate" content="es_ES" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hetta Huskies — Husky Safaris in Finnish Lapland" />
+  <meta name="twitter:description" content="Award-winning husky safaris 200 km inside the Arctic Circle — day tours, multi-day expeditions and aurora sled rides with 200+ sled dogs in Hetta, Finnish Lapland." />
+  <meta name="twitter:image" content="https://www.hettahuskies.com/assets/img/og-cover.jpg" />
+  <meta name="twitter:image:alt" content="A Hetta Huskies sled-dog team running across the snow in Finnish Lapland" />
+
+  <!-- Language alternates -->
+  <link rel="alternate" hreflang="en" href="https://www.hettahuskies.com/" />
+  <link rel="alternate" hreflang="fr" href="https://www.hettahuskies.com/fr/" />
+  <link rel="alternate" hreflang="de" href="https://www.hettahuskies.com/deu/" />
+  <link rel="alternate" hreflang="fi" href="https://www.hettahuskies.com/fin/" />
+  <link rel="alternate" hreflang="es" href="https://www.hettahuskies.com/es/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.hettahuskies.com/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet" />
+
+  <!-- Preload the LCP hero image so it fetches in parallel with the render-blocking CSS/fonts. -->
+  <link rel="preload" as="image" type="image/webp" fetchpriority="high"
+        imagesrcset="assets/img/hh/hero/Joe1-1200.webp 1200w, assets/img/hh/hero/Joe1-2k.webp 2000w, assets/img/hh/hero/Joe1-uhd.webp 4000w"
+        imagesizes="100vw" />
+  <link rel="stylesheet" href="assets/css/style.css?v=21" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🐺%3C/text%3E%3C/svg%3E" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["TouristAttraction", "LocalBusiness"],
+    "name": "Hetta Huskies",
+    "alternateName": "CAPE Lapland — Hetta Huskies",
+    "description": "Award-winning husky safari kennel 200 km inside the Arctic Circle in Hetta, Finnish Lapland. Day tours, multi-day sled-dog expeditions, aurora rides and a no-kill home for 200+ huskies.",
+    "url": "https://www.hettahuskies.com/",
+    "logo": "https://www.hettahuskies.com/assets/img/logo.png",
+    "image": "https://www.hettahuskies.com/assets/img/og-cover.jpg",
+    "telephone": "+358166415900",
+    "email": "info@hettahuskies.com",
+    "foundingDate": "2008",
+    "founder": [
+      { "@type": "Person", "name": "Pasi Ikonen" },
+      { "@type": "Person", "name": "Anna McCormack" }
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Hetantie 211",
+      "addressLocality": "Enontekiö",
+      "postalCode": "99400",
+      "addressRegion": "Lapland",
+      "addressCountry": "FI"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 68.3853, "longitude": 23.8996 },
+    "areaServed": "Finnish Lapland",
+    "knowsLanguage": ["en", "fi", "fr", "de", "es"],
+    "slogan": "Run with the wild.",
+    "sameAs": [
+      "https://www.instagram.com/hettahuskies/",
+      "https://www.facebook.com/pages/CAPE-LAPLAND-HETTA-HUSKIES/85802944125",
+      "https://www.youtube.com/user/CapeLapland",
+      "https://medium.com/hetta-huskies",
+      "https://fi.pinterest.com/hettahuskies/",
+      "https://www.tripadvisor.com/Attraction_Review-g189916-d5312565-Reviews-Hetta_Huskies-Enontekio_Lapland.html"
+    ],
+    "award": [
+      "GOLD — Best for Animal Welfare, World Responsible Tourism Awards 2015",
+      "TripAdvisor Hall of Fame 2020",
+      "TripAdvisor Certificate of Excellence 2016–2019",
+      "Adventure Activity of the Year 2019",
+      "Cultural Tour Company of the Year 2020"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============================================================
+       NAV
+  ============================================================ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-row">
+      <a href="#top" class="brand" aria-label="Hetta Huskies — home">
+        <picture><source type="image/webp" srcset="assets/img/logo.webp" /><img class="brand-logo" src="assets/img/logo.png" alt="Hetta Huskies — Lapland, Arctic Finland" width="333" height="86" /></picture>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <a href="#tours">Tours</a>
+        <a href="#owners">Owners</a>
+        <a href="#dogs">Dogs</a>
+        <a href="#adopt">Adopt</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#visit" class="weather-pill" id="weatherPill" aria-label="Live conditions in Hetta">
+          <span class="weather-icon" aria-hidden="true">❄</span>
+          <span class="weather-value">···</span>
+        </a>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <span class="lang-btn is-active" aria-current="true" lang="en">
+            <img src="assets/img/hh/flags/en.png?v=2" alt="" width="18" height="18" />
+            <span class="lang-code">EN</span>
+          </span>
+          <a class="lang-btn" href="/fr/" hreflang="fr" aria-label="Français" lang="fr">
+            <img src="assets/img/hh/flags/fr.png?v=2" alt="" width="18" height="18" />
+            <span class="lang-code">FR</span>
+          </a>
+          <a class="lang-btn" href="/deu/" hreflang="de" aria-label="Deutsch" lang="de">
+            <img src="assets/img/hh/flags/de.png?v=2" alt="" width="18" height="18" />
+            <span class="lang-code">DE</span>
+          </a>
+          <a class="lang-btn" href="/fin/" hreflang="fi" aria-label="Suomi" lang="fi">
+            <img src="assets/img/hh/flags/fi.png?v=2" alt="" width="18" height="18" />
+            <span class="lang-code">FI</span>
+          </a>
+          <a class="lang-btn" href="/es/" hreflang="es" aria-label="Español" lang="es">
+            <img src="assets/img/hh/flags/es.png?v=2" alt="" width="18" height="18" />
+            <span class="lang-code">ES</span>
+          </a>
+        </div>
+        <a href="https://fareharbor.com/embeds/book/hettahuskies/?full-items=yes&amp;u=15a3b3a7-5a78-4e6a-be76-cab3af4ada57&amp;from-ssl=no" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Book</a>
+      </div>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================================================
+         HERO
+    ============================================================ -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-carousel" id="heroCarousel">
+          <picture><source type="image/webp" srcset="assets/img/hh/hero/Joe1-1200.webp 1200w, assets/img/hh/hero/Joe1-2k.webp 2000w, assets/img/hh/hero/Joe1-uhd.webp 4000w" sizes="100vw" /><img class="hero-slide is-active"
+               src="assets/img/hh/hero/Joe1-2k.jpg"
+               srcset="assets/img/hh/hero/Joe1-1200.jpg 1200w,
+                       assets/img/hh/hero/Joe1-2k.jpg 2000w,
+                       assets/img/hh/hero/Joe1-uhd.jpg 4000w"
+               sizes="100vw"
+               alt="" fetchpriority="high" width="4000" height="1600" /></picture>
+          <picture><source type="image/webp" srcset="assets/img/hh/hero/binbon3-1200.webp 1200w, assets/img/hh/hero/binbon3-2k.webp 2000w, assets/img/hh/hero/binbon3-uhd.webp 4000w" sizes="100vw" /><img class="hero-slide"
+               src="assets/img/hh/hero/binbon3-2k.jpg"
+               srcset="assets/img/hh/hero/binbon3-1200.jpg 1200w,
+                       assets/img/hh/hero/binbon3-2k.jpg 2000w,
+                       assets/img/hh/hero/binbon3-uhd.jpg 4000w"
+               sizes="100vw"
+               alt="" loading="lazy" width="4000" height="1600" /></picture>
+          <picture><source type="image/webp" srcset="assets/img/hh/hero/embin-1200.webp 1200w, assets/img/hh/hero/embin-2k.webp 2000w, assets/img/hh/hero/embin-uhd.webp 4000w" sizes="100vw" /><img class="hero-slide"
+               src="assets/img/hh/hero/embin-2k.jpg"
+               srcset="assets/img/hh/hero/embin-1200.jpg 1200w,
+                       assets/img/hh/hero/embin-2k.jpg 2000w,
+                       assets/img/hh/hero/embin-uhd.jpg 4000w"
+               sizes="100vw"
+               alt="" loading="lazy" width="4000" height="1600" /></picture>
+          <picture><source type="image/webp" srcset="assets/img/hh/hero/fulldayfrnt-1200.webp 1200w, assets/img/hh/hero/fulldayfrnt-2k.webp 2000w, assets/img/hh/hero/fulldayfrnt-uhd.webp 4000w" sizes="100vw" /><img class="hero-slide"
+               src="assets/img/hh/hero/fulldayfrnt-2k.jpg"
+               srcset="assets/img/hh/hero/fulldayfrnt-1200.jpg 1200w,
+                       assets/img/hh/hero/fulldayfrnt-2k.jpg 2000w,
+                       assets/img/hh/hero/fulldayfrnt-uhd.jpg 4000w"
+               sizes="100vw"
+               alt="" loading="lazy" width="4000" height="1600" /></picture>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="aurora aurora-1"></div>
+        <div class="aurora aurora-2"></div>
+
+        <div class="hero-dots" role="group" aria-label="Hero photos">
+          <button class="hero-dot is-active" type="button" data-slide="0" aria-label="Show photo 1"></button>
+          <button class="hero-dot" type="button" data-slide="1" aria-label="Show photo 2"></button>
+          <button class="hero-dot" type="button" data-slide="2" aria-label="Show photo 3"></button>
+          <button class="hero-dot" type="button" data-slide="3" aria-label="Show photo 4"></button>
+        </div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow eyebrow-light coords">N 68°23′07.1″ &nbsp;·&nbsp; E 23°53′58.7″</p>
+        <h1 class="hero-title">
+          Run with <span class="ink-glow">the wild.</span>
+        </h1>
+        <p class="hero-sub">
+          Welcome to responsible mushing in the High Arctic. Over 200&nbsp;huskies, eighteen winters in, 200&nbsp;km inside the Arctic Circle.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#tours" class="btn btn-primary">Find your safari</a>
+          <a href="#dogs" class="btn btn-ghost">Meet the dogs</a>
+        </div>
+
+        <div class="hero-trust">
+          <a href="#awards-title" class="trust-badge trust-badge--wide" aria-label="Carbon Negative — Sustainable Travel Finland">
+            <picture><source type="image/webp" srcset="assets/img/hh/awards/sustainable-travel-finland.webp" /><img src="assets/img/hh/awards/sustainable-travel-finland.png" alt="" /></picture>
+          </a>
+          <a href="#awards-title" class="trust-cta">All awards <span aria-hidden="true">→</span></a>
+        </div>
+
+        <a href="#story" class="scroll-cue" aria-label="Scroll to story">
+          <span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         AWARDS & RECOGNITION
+    ============================================================ -->
+    <section class="section awards" aria-labelledby="awards-title">
+      <div class="container">
+        <div class="awards-head">
+          <p class="eyebrow">Awards &amp; recognition</p>
+          <h2 id="awards-title" class="awards-title">
+            Earned in the field. <em>Never bought.</em>
+          </h2>
+          <p class="awards-lede">
+            Eighteen winters of getting it right — and a wall of awards to back it up.
+          </p>
+        </div>
+
+        <ul class="awards-grid">
+          <li class="award-card award-card--feature">
+            <div class="award-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/awards/welfare-gold-2015.webp" /><img src="assets/img/hh/awards/welfare-gold-2015.png" alt="World Responsible Tourism Awards 2015 — GOLD — Best for Animal Welfare Initiative" /></picture>
+            </div>
+            <div class="award-meta">
+              <span class="award-rank">Gold</span>
+              <span class="award-name">Best for Animal Welfare</span>
+              <span class="award-issuer">World Responsible Tourism Awards · 2015</span>
+            </div>
+          </li>
+
+          <li class="award-card">
+            <div class="award-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/awards/ta-hall-of-fame-2020.webp" /><img src="assets/img/hh/awards/ta-hall-of-fame-2020.jpg" alt="TripAdvisor Hall of Fame 2020 badge" /></picture>
+            </div>
+            <div class="award-meta">
+              <span class="award-rank">Hall of Fame</span>
+              <span class="award-name">Top-rated activity</span>
+              <span class="award-issuer">TripAdvisor · 2020</span>
+            </div>
+          </li>
+
+          <li class="award-card">
+            <div class="award-img award-img--wide">
+              <picture><source type="image/webp" srcset="assets/img/hh/awards/ta-4x-coe.webp" /><img src="assets/img/hh/awards/ta-4x-coe.jpg" alt="TripAdvisor Certificate of Excellence — 2016, 2017, 2018, 2019" /></picture>
+            </div>
+            <div class="award-meta">
+              <span class="award-rank">4× in a row</span>
+              <span class="award-name">Certificate of Excellence</span>
+              <span class="award-issuer">TripAdvisor · 2016–2019</span>
+            </div>
+          </li>
+
+          <li class="award-card">
+            <div class="award-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/awards/tnha-2020.webp" /><img src="assets/img/hh/awards/tnha-2020.png" alt="Travel and Hospitality Awards 2020 winner badge" /></picture>
+            </div>
+            <div class="award-meta">
+              <span class="award-rank">Winner</span>
+              <span class="award-name">Cultural Tour Company of the Year</span>
+              <span class="award-issuer">Travel &amp; Hospitality Awards · 2020</span>
+            </div>
+          </li>
+
+          <li class="award-card">
+            <div class="award-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/awards/tnha-generic.webp" /><img src="assets/img/hh/awards/tnha-generic.png" alt="Travel and Hospitality Award Winner badge" /></picture>
+            </div>
+            <div class="award-meta">
+              <span class="award-rank">Winner</span>
+              <span class="award-name">Adventure Activity of the Year</span>
+              <span class="award-issuer">Travel &amp; Hospitality Awards · 2019</span>
+            </div>
+          </li>
+
+          <li class="award-card">
+            <div class="award-img award-img--wide">
+              <picture><source type="image/webp" srcset="assets/img/hh/awards/sustainable-travel-finland.webp" /><img src="assets/img/hh/awards/sustainable-travel-finland.png" alt="Sustainable Travel Finland — Carbon Negative — Earth Positive" /></picture>
+            </div>
+            <div class="award-meta">
+              <span class="award-rank">Certified</span>
+              <span class="award-name">Carbon Negative · Earth Positive</span>
+              <span class="award-issuer">Sustainable Travel Finland</span>
+            </div>
+          </li>
+
+          <li class="award-card">
+            <div class="award-img award-img--dark">
+              <picture><source type="image/webp" srcset="assets/img/hh/awards/winston-churchill.webp" /><img src="assets/img/hh/awards/winston-churchill.png" alt="Winston Churchill Memorial Trust" /></picture>
+            </div>
+            <div class="award-meta">
+              <span class="award-rank">Fellowship</span>
+              <span class="award-name">Memorial Trust Award</span>
+              <span class="award-issuer">Winston Churchill Memorial Trust</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         THE PROMISE
+    ============================================================ -->
+    <section class="section promise" id="story" aria-labelledby="promise-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Responsible mushing · since 2008</p>
+          <h2 id="promise-title" class="section-title">
+            Over 200 huskies. One promise:<br />
+            <em>their welfare</em> comes first.
+          </h2>
+          <p class="section-lede">
+            Hetta Huskies is an award-winning sled-dog kennel and the heart of CAPE Lapland — Finland's Centre for Arctic and Polar Exploration. Eighteen winters of dog-first safaris, 200&nbsp;km inside the Arctic Circle.
+          </p>
+        </div>
+
+        <div class="pillars">
+          <article class="pillar">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 48 48" aria-hidden="true">
+                <path d="M16 18c-2.2 0-4 1.8-4 4s1.8 4 4 4 4-1.8 4-4-1.8-4-4-4zm16 0c-2.2 0-4 1.8-4 4s1.8 4 4 4 4-1.8 4-4-1.8-4-4-4zm-8-10c-2.2 0-4 1.8-4 4s1.8 4 4 4 4-1.8 4-4-1.8-4-4-4zm0 18c-5 0-10 3-10 8 0 3 3 6 10 6s10-3 10-6c0-5-5-8-10-8z" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3>200+ huskies, all named</h3>
+            <p>Alaskan, Siberian, Taimyr and Nenet Laika. Vet-led care. A no-kill policy for retirees — one of the very few in Scandinavia.</p>
+          </article>
+
+          <article class="pillar">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 48 48" aria-hidden="true">
+                <path d="M24 4l5.5 14L44 19l-11 9 4 14-13-8-13 8 4-14-11-9 14.5-1z" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3>GOLD award, animal welfare</h3>
+            <p>World Responsible Tourism Award 2015 (Animal Welfare). 'Adventure Activity of the Year' 2019. 'Cultural Tour Company of the Year' 2020.</p>
+          </article>
+
+          <article class="pillar">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 48 48" aria-hidden="true">
+                <circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M24 10v4M24 34v4M10 24h4M34 24h4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M24 14l4 10-4 10-4-10z" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3>Real wilderness</h3>
+            <p>Trails into the Pallas-Yllästunturi backcountry — not the car park. Frozen lakes. Old taiga. Genuine silence.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         THE OWNERS
+    ============================================================ -->
+    <section class="section owners" id="owners" aria-labelledby="owners-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Who runs this</p>
+          <h2 id="owners-title" class="section-title">
+            Two people. <em>Two hundred dogs.</em> One promise.
+          </h2>
+          <p class="section-lede">
+            Pasi Ikonen and Anna McCormack married in 2003, moved to Hetta in 2005, and ran their first client season in 2008 — while Pasi was simultaneously skiing solo to the South Pole. Twenty winters on, they're still the ones in the kennel before sunrise.
+          </p>
+        </div>
+
+        <div class="owners-grid">
+          <article class="owner-card">
+            <div class="owner-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/owners/pasi.webp" /><img src="assets/img/hh/owners/pasi.jpg" alt="Pasi Ikonen, co-owner of Hetta Huskies, in winter expedition gear" loading="lazy" /></picture>
+            </div>
+            <div class="owner-body">
+              <p class="eyebrow eyebrow-small">Pasi Ikonen</p>
+              <h3>Finnish polar explorer.<br/>Co-owner.</h3>
+              <p>Ex-border-patrol officer who once trained a commando troop with a German Shepherd called Gordon. Skied solo and unsupported to the South Pole in 2008 — leaving Anna to run the first full client season with 20 pups in the house.</p>
+              <ul class="owner-creds">
+                <li>Winston Churchill Memorial Trust Fellow</li>
+                <li>Motivational speaker &amp; expedition leader</li>
+                <li>Bilingual EN / FI</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="owner-card">
+            <div class="owner-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/owners/anna.webp" /><img src="assets/img/hh/owners/anna.jpg" alt="Anna McCormack, co-owner of Hetta Huskies" loading="lazy" /></picture>
+            </div>
+            <div class="owner-body">
+              <p class="eyebrow eyebrow-small">Anna McCormack</p>
+              <h3>Adventure Racer.<br/>Co-owner.</h3>
+              <p>The other half of the partnership and the one who held it all together that first winter — running an international job, twenty puppies, and a brand-new commercial dog operation while her husband was at the bottom of the planet.</p>
+              <ul class="owner-creds">
+                <li>Adventure racer &amp; expedition planner</li>
+                <li>Drives the dog-welfare standards work</li>
+                <li>British, fluent EN / FI</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TOURS
+    ============================================================ -->
+    <section class="section tours" id="tours" aria-labelledby="tours-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Pick your trail</p>
+          <h2 id="tours-title" class="section-title">
+            Half a day, or half a week — <em>your call.</em>
+          </h2>
+          <p class="section-lede">
+            From a frost-bright afternoon out on the lake to a five-day expedition
+            sleeping in remote cabins, every safari runs with the same dog-first care.
+          </p>
+        </div>
+
+        <div class="filter-pills" role="tablist" aria-label="Filter tours">
+          <button class="pill is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="pill" data-filter="day" role="tab" aria-selected="false">Day</button>
+          <button class="pill" data-filter="multi" role="tab" aria-selected="false">Multi-day</button>
+          <button class="pill" data-filter="aurora" role="tab" aria-selected="false">Aurora</button>
+          <button class="pill" data-filter="summer" role="tab" aria-selected="false">Summer</button>
+        </div>
+
+        <div class="tours-grid" id="toursGrid">
+
+          <article class="tour-card" data-cat="day">
+            <div class="tour-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/Eliel.webp" /><img src="assets/img/hh/Eliel.jpg" alt="A young child driving a small husky sled through a snowy forest" loading="lazy" /></picture>
+              <span class="chip chip-duration">½ day</span>
+            </div>
+            <div class="tour-body">
+              <h3>Magic of Winter</h3>
+              <p class="tour-meta">20 km · December – April · from €95 pp</p>
+              <p>Your first real taste of mushing. Harness up, learn the lines, and let the team show you what they were born to do.</p>
+              <a href="#book" class="tour-link">Explore <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="tour-card" data-cat="day">
+            <div class="tour-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/binbon3.webp" /><img src="assets/img/hh/binbon3.jpg" alt="A husky team running toward the camera at sunset with a musher in a red parka" loading="lazy" /></picture>
+              <span class="chip chip-duration">Full day</span>
+            </div>
+            <div class="tour-body">
+              <h3>Call of the Wild</h3>
+              <p class="tour-meta">30 km · January – April · from €205 pp</p>
+              <p>A full day in the saddle. Lunch by an open fire, your dogs napping at your feet, the trail still ahead of you.</p>
+              <a href="#book" class="tour-link">Explore <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="tour-card" data-cat="multi aurora">
+            <div class="tour-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/wilderness-cabin.webp" /><img src="assets/img/hh/wilderness-cabin.jpg" width="800" height="600" alt="A snow-covered timber wilderness cabin among frosted trees in deep winter" loading="lazy" /></picture>
+              <span class="chip chip-duration">2 days</span>
+            </div>
+            <div class="tour-body">
+              <h3>2-Day Polar Tour</h3>
+              <p class="tour-meta">December – January · 1 overnight · from €700</p>
+              <p>Two days of mushing, one night in a traditional kota by the farm. The kind of dark you forget exists in cities.</p>
+              <a href="#book" class="tour-link">Explore <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="tour-card" data-cat="multi">
+            <div class="tour-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/madcloud3.webp" /><img src="assets/img/hh/madcloud3.jpg" alt="A distant husky team and musher crossing a vast snowy tundra plain" loading="lazy" /></picture>
+              <span class="chip chip-duration">3 days</span>
+            </div>
+            <div class="tour-body">
+              <h3>Taiga Tour</h3>
+              <p class="tour-meta">Primarily April · 2 overnights · from €1,250</p>
+              <p>Three days through the spring taiga. Long light, soft snow, and the kind of pace that lets you actually listen.</p>
+              <a href="#book" class="tour-link">Explore <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="tour-card" data-cat="multi">
+            <div class="tour-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/embin.webp" /><img src="assets/img/hh/embin.jpg" alt="A husky team standing alert on the snow with their musher in a red parka, bright blue sky" loading="lazy" /></picture>
+              <span class="chip chip-duration">5 days</span>
+            </div>
+            <div class="tour-body">
+              <h3>5-Day Wilderness Safari</h3>
+              <p class="tour-meta">January – April · 4 overnights · from €1,875</p>
+              <p>Our signature. Five days, your own team, remote cabins, real wilderness. You leave a tourist, you arrive home a musher.</p>
+              <a href="#book" class="tour-link">Explore <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="tour-card" data-cat="aurora">
+            <div class="tour-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/aurora-sky.webp" /><img src="assets/img/hh/aurora-sky.jpg" width="800" height="600" alt="A sweeping green aurora borealis filling the night sky over Finnish Lapland" loading="lazy" /></picture>
+              <span class="chip chip-duration">Evening</span>
+            </div>
+            <div class="tour-body">
+              <h3>Northern Lights by Dogsled</h3>
+              <p class="tour-meta">September – April · 3–4 hrs · from €175</p>
+              <p>Out of the village light. Hot drink in hand. Eyes on the sky. The dogs settle, and so do you.</p>
+              <a href="#book" class="tour-link">Explore <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="tour-card" data-cat="summer">
+            <div class="tour-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/Obama.webp" /><img src="assets/img/hh/Obama.jpg" alt="A husky puppy running through a green summer forest, tongue out" loading="lazy" /></picture>
+              <span class="chip chip-duration">Half day</span>
+            </div>
+            <div class="tour-body">
+              <h3>Midnight Sun Mornings</h3>
+              <p class="tour-meta">June – August · 3–5 hrs</p>
+              <p>Summer at the farm. Meet the dogs off-season, hike with them, learn what mushing looks like without the snow.</p>
+              <a href="#book" class="tour-link">Explore <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="tour-card" data-cat="day">
+            <div class="tour-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/sm-sisanki.webp" /><img src="assets/img/hh/sm-sisanki.jpg" alt="A snowmobile rider beside a snow-covered wilderness cabin at golden hour" loading="lazy" /></picture>
+              <span class="chip chip-duration">Half day</span>
+            </div>
+            <div class="tour-body">
+              <h3>Snowmobile Trails</h3>
+              <p class="tour-meta">December – April · 2–4 hrs · from €80</p>
+              <p>A faster way into the same wild. Guided routes through forest and frozen lake, with stops to listen for ptarmigan.</p>
+              <a href="#book" class="tour-link">Explore <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MORE THAN MUSHING
+    ============================================================ -->
+    <section class="section more" id="more" aria-labelledby="more-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">More than mushing</p>
+          <h2 id="more-title" class="section-title">
+            On the farm. <em>Year-round.</em>
+          </h2>
+          <p class="section-lede">
+            You don't have to harness up to meet the dogs. We run farm visits, puppy encounters, hikes, fatbike rides and Sámi cultural evenings every season.
+          </p>
+        </div>
+
+        <ul class="more-grid">
+          <li class="more-card">
+            <div class="more-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M16 5c-2 0-4 2-4 4 0 1 .5 2 1 2.5C11 12.5 9 14.5 9 17c0 3 2.5 4 7 4s7-1 7-4c0-2.5-2-4.5-4-5.5.5-.5 1-1.5 1-2.5 0-2-2-4-4-4z" fill="currentColor"/></svg>
+            </div>
+            <h3>Puppy encounters</h3>
+            <p>Forty-five minutes in the puppy pen. Yes, really.</p>
+          </li>
+
+          <li class="more-card">
+            <div class="more-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M4 24h24M8 24v-6l4-3 4 3v6M18 24V14l4-3 4 3v10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Farm visits</h3>
+            <p>No sled, no commitment. Just meet 200 dogs.</p>
+          </li>
+
+          <li class="more-card">
+            <div class="more-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><circle cx="10" cy="22" r="5" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="22" cy="22" r="5" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M10 22l6-10h6l-2 5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Fatbike trails</h3>
+            <p>Same wild, different wheels. Year-round trails.</p>
+          </li>
+
+          <li class="more-card">
+            <div class="more-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M6 26V10l10-4 10 4v16M6 26h20M12 26v-6h8v6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Lappish Joiku evenings</h3>
+            <p>Traditional Sámi singing around a fire.</p>
+          </li>
+
+          <li class="more-card">
+            <div class="more-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M16 4C9 4 5 11 5 16c0 6 5 11 11 11s11-5 11-11c0-5-4-12-11-12z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M11 16h10M16 11v10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Husky day hikes</h3>
+            <p>Walk the trails with a dog on a long lead.</p>
+          </li>
+
+          <li class="more-card">
+            <div class="more-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M8 6h16v8a8 8 0 0 1-16 0z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M14 22v4h4v-4M10 26h12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Husky Guide School</h3>
+            <p>3-day camps. Veterinary placements. We train the next ones.</p>
+          </li>
+
+          <li class="more-card">
+            <div class="more-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M6 14l10-8 10 8v12H6z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M13 26v-7h6v7M13 19h6" stroke="currentColor" stroke-width="2.5"/></svg>
+            </div>
+            <h3>Dog hotel &amp; daycare</h3>
+            <p>Leave your dog with people who know dogs.</p>
+          </li>
+
+          <li class="more-card">
+            <div class="more-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 5v22M5 16h22M9 9c4 6 10 6 14 0M9 23c4-6 10-6 14 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Bushcraft &amp; survival</h3>
+            <p>Wilderness first aid. Avalanche safety. Real-skill weeks.</p>
+          </li>
+        </ul>
+
+        <div class="welfare-callout">
+          <div class="welfare-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M24 4l5.5 14L44 19l-11 9 4 14-13-8-13 8 4-14-11-9 14.5-1z" fill="currentColor"/></svg>
+          </div>
+          <div class="welfare-text">
+            <h3>We don't just meet the welfare standards. We help write them.</h3>
+            <p>
+              Founding members of the <strong>Lappish Sleddog Entrepreneur's Association</strong>. Signed up to the <strong>Mush with PRIDE</strong> voluntary codes of practice. Active in baselining Finland's national sled-dog welfare regulations. The GOLD award in 2015 wasn't an accident — it was an audit.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         A DAY ON THE TRAIL
+    ============================================================ -->
+    <section class="section trail" aria-labelledby="trail-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">A day on the trail</p>
+          <h2 id="trail-title" class="section-title">
+            What it actually feels like.
+          </h2>
+        </div>
+
+        <ol class="moments">
+          <li class="moment">
+            <div class="moment-time">
+              <span class="moment-label">Morning</span>
+              <span class="moment-hour">08:30</span>
+            </div>
+            <div class="moment-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/BelDiv.webp" /><img src="assets/img/hh/BelDiv.jpg" alt="Two huskies in harnesses with bright blue eyes, ready to run" loading="lazy" /></picture>
+            </div>
+            <div class="moment-body">
+              <h3>Meet your eight.</h3>
+              <p>They'll know your scent before you know their names. Coffee in your gloves, dogs yelling for the harness, your guide running through the lines one more time.</p>
+            </div>
+          </li>
+
+          <li class="moment moment-reverse">
+            <div class="moment-time">
+              <span class="moment-label">Midday</span>
+              <span class="moment-hour">11:40</span>
+            </div>
+            <div class="moment-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/fulldayfrnt.webp" /><img src="assets/img/hh/fulldayfrnt.jpg" alt="Silhouette of a husky team sledding across a frozen lake at sunset" loading="lazy" /></picture>
+            </div>
+            <div class="moment-body">
+              <h3>Sixteen paws drumming snow.</h3>
+              <p>Forest opens. Lake opens. Sky opens. You stop checking the time. The only sound is breath and runners and the soft thud of paws finding their rhythm.</p>
+            </div>
+          </li>
+
+          <li class="moment">
+            <div class="moment-time">
+              <span class="moment-label">Dusk</span>
+              <span class="moment-hour">15:20</span>
+            </div>
+            <div class="moment-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/sm-Antiskota.webp" /><img src="assets/img/hh/sm-Antiskota.jpg" alt="Inside a traditional kota at night with a fire burning at the centre" loading="lazy" /></picture>
+            </div>
+            <div class="moment-body">
+              <h3>Reindeer stew. Birchwood smoke.</h3>
+              <p>Stories that started before you arrived. Your dogs curled in the snow at your feet. Hands warm around a tin mug. Nobody in a hurry to leave.</p>
+            </div>
+          </li>
+
+          <li class="moment moment-reverse">
+            <div class="moment-time">
+              <span class="moment-label">Night</span>
+              <span class="moment-hour">21:00</span>
+            </div>
+            <div class="moment-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/aurora-farm.webp" /><img src="assets/img/hh/aurora-farm.jpg" width="536" height="356" alt="Green aurora borealis swirling over the snow-covered trees and buildings of the Hetta Huskies farm" loading="lazy" /></picture>
+            </div>
+            <div class="moment-body">
+              <h3>Aurora on the cabin window.</h3>
+              <p>Dogs asleep. The world quiet in a way you'd half-forgotten was possible. You stand outside in your socks because you can't quite believe it. You, finally, the same.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         MEET THE DOGS
+    ============================================================ -->
+    <section class="section dogs" id="dogs" aria-labelledby="dogs-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Meet the dogs</p>
+          <h2 id="dogs-title" class="section-title">
+            They run this place. <em>Literally.</em>
+          </h2>
+          <p class="section-lede">
+            Over 200 huskies, every one of them named, known, and cared for like the working athlete they are. Here are a few of the regulars you might harness up with.
+          </p>
+        </div>
+
+        <div class="dogs-grid">
+          <figure class="dog-card">
+            <picture><source type="image/webp" srcset="assets/img/hh/Leon2.webp" /><img src="assets/img/hh/Leon2.jpg" alt="Close-up portrait of a husky with grey and tan fur, sun behind, snow on chin" loading="lazy" /></picture>
+            <figcaption>
+              <span class="dog-name">Leon</span>
+              <span class="dog-bio">Lead dog. Decided which way the trail goes before you finished your coffee.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="dog-card">
+            <picture><source type="image/webp" srcset="assets/img/hh/cathmal2.webp" /><img src="assets/img/hh/cathmal2.jpg" alt="A retired husky resting their head against a guide who is gently holding them" loading="lazy" /></picture>
+            <figcaption>
+              <span class="dog-name">Cathmal</span>
+              <span class="dog-bio">Retired now, but still the gentlest soul on the farm. Living out her days under the no-kill policy.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="dog-card">
+            <picture><source type="image/webp" srcset="assets/img/hh/Obama.webp" /><img src="assets/img/hh/Obama.jpg" alt="A husky puppy running through a summer forest, tongue out" loading="lazy" /></picture>
+            <figcaption>
+              <span class="dog-name">Obama</span>
+              <span class="dog-bio">Summer pup, big personality. Convinced every guest is here specifically for him.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="dog-card">
+            <picture><source type="image/webp" srcset="assets/img/hh/kotadogs.webp" /><img src="assets/img/hh/kotadogs.jpg" alt="Two huskies resting on red beds inside a warm wooden cabin" loading="lazy" /></picture>
+            <figcaption>
+              <span class="dog-name">Bin &amp; Bon</span>
+              <span class="dog-bio">Pack of two. Off duty. The reward for a hard run is a warm bed and a friend on it.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="dog-card">
+            <picture><source type="image/webp" srcset="assets/img/hh/puprun.webp" /><img src="assets/img/hh/puprun.jpg" alt="Three young husky pups running together through the snow" loading="lazy" /></picture>
+            <figcaption>
+              <span class="dog-name">The Litter</span>
+              <span class="dog-bio">First winter on snow. Born here. Named here. Headed for the front of the line one day.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="dog-card">
+            <picture><source type="image/webp" srcset="assets/img/hh/pups2.webp" /><img src="assets/img/hh/pups2.jpg" alt="Two black-and-white husky puppies with bright blue eyes" loading="lazy" /></picture>
+            <figcaption>
+              <span class="dog-name">Mad &amp; Cloud</span>
+              <span class="dog-bio">Blue-eyed siblings. Will pose for any camera in the postcode.</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="breeds">
+          <p class="eyebrow eyebrow-small">The four breeds on the farm</p>
+          <ul class="breeds-grid">
+            <li class="breed">
+              <span class="breed-pct" data-count-to="70" data-count-prefix="~" data-count-suffix="%">~70%</span>
+              <span class="breed-name">Alaskan Husky</span>
+              <span class="breed-note">Working sled dogs. Built for distance, not posters.</span>
+            </li>
+            <li class="breed">
+              <span class="breed-pct" data-count-to="20" data-count-prefix="~" data-count-suffix="%">~20%</span>
+              <span class="breed-name">Siberian Husky</span>
+              <span class="breed-note">The face most people picture. Blue eyes, big voice.</span>
+            </li>
+            <li class="breed">
+              <span class="breed-pct" data-count-to="5" data-count-prefix="~" data-count-suffix="%">~5%</span>
+              <span class="breed-name">Taimyr</span>
+              <span class="breed-note">Primitive Siberian breed. Tough, instinctive, ancient.</span>
+            </li>
+            <li class="breed">
+              <span class="breed-pct" data-count-to="5" data-count-prefix="~" data-count-suffix="%">~5%</span>
+              <span class="breed-name">Nenet Laika crosses</span>
+              <span class="breed-note">Reindeer-herding heritage. Sharp, sure-footed.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="dog-stats">
+          <div class="dog-stat"><strong data-count-to="200" data-count-suffix="+">200+</strong><span>huskies</span></div>
+          <div class="dog-stat"><strong>All</strong><span>named</span></div>
+          <div class="dog-stat"><strong>No-kill</strong><span>retirement</span></div>
+          <div class="dog-stat"><strong>Vet-led</strong><span>care</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         DID YOU KNOW? — husky facts
+    ============================================================ -->
+    <section class="section facts" id="facts" aria-labelledby="facts-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Before you arrive</p>
+          <h2 id="facts-title" class="section-title">
+            Did you know? <em>Husky home truths.</em>
+          </h2>
+          <p class="section-lede">
+            These aren't the huskies from the films. They're working Arctic athletes — with jobs, opinions, and a 10,000-year-old urge to run. Tap a card to learn more.
+          </p>
+        </div>
+
+        <ul class="facts-grid">
+          <li>
+            <button class="fact-card" type="button" aria-expanded="false">
+              <span class="fact-inner">
+                <span class="fact-face fact-front">
+                  <span class="fact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 32 32"><path d="M18 3 8 18h7l-1 11 10-15h-7z" fill="currentColor"/></svg>
+                  </span>
+                  <span class="fact-stat"><span class="count" data-count-to="10000" data-count-sep="1" data-count-suffix="+">10,000+</span> kcal</span>
+                  <span class="fact-head">A hard day's run</span>
+                  <span class="fact-hint" aria-hidden="true">Flip →</span>
+                </span>
+                <span class="fact-face fact-back" aria-hidden="true">
+                  <span class="fact-body">On a long run a sled dog can burn over 10,000 calories — more than a Tour de France rider. It's exactly why we track each dog's diet, distance and rest, day by day.</span>
+                </span>
+              </span>
+            </button>
+          </li>
+
+          <li>
+            <button class="fact-card" type="button" aria-expanded="false">
+              <span class="fact-inner">
+                <span class="fact-face fact-front">
+                  <span class="fact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 32 32"><path d="M16 3v26M3 16h26M7 7l18 18M25 7 7 25" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+                  </span>
+                  <span class="fact-head">Built for &minus;40&deg;C</span>
+                  <span class="fact-hint" aria-hidden="true">Flip →</span>
+                </span>
+                <span class="fact-face fact-back" aria-hidden="true">
+                  <span class="fact-body">A double coat — insulating underfur beneath weatherproof guard hairs — lets a husky curl up and sleep happily in the snow while you reach for another layer.</span>
+                </span>
+              </span>
+            </button>
+          </li>
+
+          <li>
+            <button class="fact-card" type="button" aria-expanded="false">
+              <span class="fact-inner">
+                <span class="fact-face fact-front">
+                  <span class="fact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 32 32"><path d="M6 13v6h4l5 4V9l-5 4z" fill="currentColor"/><path d="M20 11a6 6 0 0 1 0 10M23.5 7a11 11 0 0 1 0 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+                  </span>
+                  <span class="fact-head">They'd rather talk than bark</span>
+                  <span class="fact-hint" aria-hidden="true">Flip →</span>
+                </span>
+                <span class="fact-face fact-back" aria-hidden="true">
+                  <span class="fact-body">Huskies howl, &ldquo;woo-woo&rdquo; and argue back. With 200 of them, the kennel is basically a choir. Expect opinions — delivered loudly, and often.</span>
+                </span>
+              </span>
+            </button>
+          </li>
+
+          <li>
+            <button class="fact-card" type="button" aria-expanded="false">
+              <span class="fact-inner">
+                <span class="fact-face fact-front">
+                  <span class="fact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 32 32"><path d="M16 27S5 20 5 12.5A5.5 5.5 0 0 1 16 9a5.5 5.5 0 0 1 11 3.5C27 20 16 27 16 27z" fill="currentColor"/></svg>
+                  </span>
+                  <span class="fact-stat"><span class="count" data-count-to="200">200</span>+</span>
+                  <span class="fact-head">working dogs, paired</span>
+                  <span class="fact-hint" aria-hidden="true">Flip →</span>
+                </span>
+                <span class="fact-face fact-back" aria-hidden="true">
+                  <span class="fact-body">Teams are matched by temperament — every dog has running partners it loves, and a few it really doesn't. Who runs with whom is carefully planned, never random.</span>
+                </span>
+              </span>
+            </button>
+          </li>
+
+          <li>
+            <button class="fact-card" type="button" aria-expanded="false">
+              <span class="fact-inner">
+                <span class="fact-face fact-front">
+                  <span class="fact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 32 32"><path d="M7 25c7 1 7-15 15-16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="24" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="7" cy="25" r="3.4" fill="currentColor"/></svg>
+                  </span>
+                  <span class="fact-head">Rarely off the lead</span>
+                  <span class="fact-hint" aria-hidden="true">Flip →</span>
+                </span>
+                <span class="fact-face fact-back" aria-hidden="true">
+                  <span class="fact-body">Ten thousand years bred to pull means &ldquo;come back&rdquo; isn't in the vocabulary. Our dogs run on lines and live behind good fences — they're escape artists, and proud of it.</span>
+                </span>
+              </span>
+            </button>
+          </li>
+
+          <li>
+            <button class="fact-card" type="button" aria-expanded="false">
+              <span class="fact-inner">
+                <span class="fact-face fact-front">
+                  <span class="fact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 32 32"><path d="M5 15 16 5l11 10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 13v13h16V13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M16 26v-7h-4" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>
+                  </span>
+                  <span class="fact-head">Retired for life</span>
+                  <span class="fact-hint" aria-hidden="true">Flip →</span>
+                </span>
+                <span class="fact-face fact-back" aria-hidden="true">
+                  <span class="fact-body">We don't put dogs down when they stop running. Retirees get sofa-homes across Europe, summer foster families, or a warm spot on the farm — for good.</span>
+                </span>
+              </span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ADOPT / SPONSOR / FOSTER
+    ============================================================ -->
+    <section class="section adopt" id="adopt" aria-labelledby="adopt-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">No-kill kennel</p>
+          <h2 id="adopt-title" class="section-title">
+            Retired dogs need homes. <em>We need help running them.</em>
+          </h2>
+          <p class="section-lede">
+            Because we don't put dogs down when they stop running, every retiree needs somewhere — and every working dog costs us roughly the same as keeping a child. There are three ways you can join in.
+          </p>
+        </div>
+
+        <ul class="adopt-grid">
+          <li class="adopt-card">
+            <div class="adopt-card-head">
+              <span class="adopt-num">01</span>
+              <h3>Adopt a retiree</h3>
+            </div>
+            <p>Take a retired sled dog home. We handle the paperwork, the vet checks and the travel logistics — wherever you live in Europe. No fee. Just the right home.</p>
+            <a href="/adopt-a-retiree/" target="_blank" rel="noopener noreferrer" class="adopt-link">Read the adoption guide <span aria-hidden="true">→</span></a>
+          </li>
+
+          <li class="adopt-card adopt-card--feature">
+            <div class="adopt-card-head">
+              <span class="adopt-num">02</span>
+              <h3>Sponsor a husky</h3>
+            </div>
+            <p>Pick a dog. Pay monthly or one-off. Get photos, updates from the trail, and the satisfaction of having a working athlete out there who's partly yours. From €15 / month.</p>
+            <a href="/sponsor-a-husky/" target="_blank" rel="noopener noreferrer" class="adopt-link">See sponsorship options <span aria-hidden="true">→</span></a>
+          </li>
+
+          <li class="adopt-card">
+            <div class="adopt-card-head">
+              <span class="adopt-num">03</span>
+              <h3>Summer foster</h3>
+            </div>
+            <p>Borrow a dog for the off-season. June to August, while we're quieter, our dogs go to vetted families across Europe for proper holidays. A working break for everyone.</p>
+            <a href="/summer-foster/" target="_blank" rel="noopener noreferrer" class="adopt-link">How fostering works <span aria-hidden="true">→</span></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         STAY WITH US
+    ============================================================ -->
+    <section class="section stay" id="stay" aria-labelledby="stay-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Stay with us</p>
+          <h2 id="stay-title" class="section-title">
+            Sleep where the silence is loudest.
+          </h2>
+        </div>
+
+        <div class="stay-grid">
+          <article class="stay-card">
+            <div class="stay-img stay-img--kota">
+              <picture><source type="image/webp" srcset="assets/img/hh/kota-snow.webp" /><img src="assets/img/hh/kota-snow.jpg" width="482" height="720" alt="A snow-laden traditional Sámi-style kota among frosted pines under a clear blue Arctic sky" loading="lazy" /></picture>
+            </div>
+            <div class="stay-body">
+              <p class="eyebrow eyebrow-small">At the farm</p>
+              <h3>The Kota</h3>
+              <p>Sleep in a traditional Sámi-style timber hut around an open fire. The dogs are a hundred steps away. The aurora is on the roof.</p>
+            </div>
+          </article>
+
+          <article class="stay-card">
+            <div class="stay-img">
+              <picture><source type="image/webp" srcset="assets/img/hh/cabin-gold.webp" /><img src="assets/img/hh/cabin-gold.jpg" width="800" height="533" alt="A wooden wilderness cabin in the snow, golden evening light on the timber and deck" loading="lazy" /></picture>
+            </div>
+            <div class="stay-body">
+              <p class="eyebrow eyebrow-small">In the wilderness</p>
+              <h3>Backcountry Cabin</h3>
+              <p>Reachable only by sled. Wood stove, hot food, no signal, all stars. The kind of room you tell people about for years.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TESTIMONIALS
+    ============================================================ -->
+    <section class="section voices" aria-labelledby="voices-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">What guests say</p>
+          <h2 id="voices-title" class="section-title">
+            5-star rated. <em>Eight years running.</em>
+          </h2>
+          <p class="section-lede">
+            Inducted into the TripAdvisor Hall of Fame in 2020 after winning the Certificate of Excellence every year from 2016 to 2019. Thousands of 5-star reviews — and counting.
+          </p>
+        </div>
+
+        <a class="ta-panel" href="https://www.tripadvisor.com/Attraction_Review-g189916-d5312565-Reviews-Hetta_Huskies-Enontekio_Lapland.html" target="_blank" rel="noopener noreferrer">
+          <div class="ta-panel-inner">
+            <div class="ta-stats">
+              <div class="ta-stat">
+                <div class="stars stars-inline" aria-hidden="true">★★★★★</div>
+                <span class="ta-stat-label">5.0 average</span>
+              </div>
+              <div class="ta-stat">
+                <strong>Thousands</strong>
+                <span class="ta-stat-label">of 5★ reviews</span>
+              </div>
+              <div class="ta-stat">
+                <strong>Hall of Fame</strong>
+                <span class="ta-stat-label">TripAdvisor 2020</span>
+              </div>
+              <div class="ta-stat">
+                <strong>GOLD</strong>
+                <span class="ta-stat-label">Responsible Tourism 2015</span>
+              </div>
+            </div>
+            <span class="ta-cta">Read every review on TripAdvisor <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         LIVE BLOG FEED (medium.com/hetta-huskies)
+    ============================================================ -->
+    <section class="section blog" id="blog" aria-labelledby="blog-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">From the kennel</p>
+          <h2 id="blog-title" class="section-title">
+            Notes from the trail.
+          </h2>
+          <p class="section-lede">
+            Long-form writing from Anna, Pasi and the guides — on dog welfare, expedition planning, and what life is actually like 200&nbsp;km inside the Arctic Circle. Pulled live from our Medium.
+          </p>
+        </div>
+
+        <div class="blog-grid" id="blogGrid" aria-live="polite" aria-busy="true">
+          <article class="blog-card is-loading" aria-hidden="true">
+            <div class="blog-skel-img"></div>
+            <div class="blog-card-body">
+              <div class="blog-skel blog-skel-sm"></div>
+              <div class="blog-skel blog-skel-lg"></div>
+              <div class="blog-skel blog-skel-md"></div>
+            </div>
+          </article>
+          <article class="blog-card is-loading" aria-hidden="true">
+            <div class="blog-skel-img"></div>
+            <div class="blog-card-body">
+              <div class="blog-skel blog-skel-sm"></div>
+              <div class="blog-skel blog-skel-lg"></div>
+              <div class="blog-skel blog-skel-md"></div>
+            </div>
+          </article>
+          <article class="blog-card is-loading" aria-hidden="true">
+            <div class="blog-skel-img"></div>
+            <div class="blog-card-body">
+              <div class="blog-skel blog-skel-sm"></div>
+              <div class="blog-skel blog-skel-lg"></div>
+              <div class="blog-skel blog-skel-md"></div>
+            </div>
+          </article>
+        </div>
+
+        <p class="blog-more">
+          <a href="https://medium.com/hetta-huskies" target="_blank" rel="noopener noreferrer" class="blog-more-link">
+            Every post on Medium <span aria-hidden="true">→</span>
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FEATURED IN
+    ============================================================ -->
+    <section class="press" aria-labelledby="press-title">
+      <div class="container">
+        <p class="press-label" id="press-title">As seen, heard &amp; filmed in</p>
+        <ul class="press-list">
+          <li>Visit Finland</li>
+          <li>Knorr — <em>Flavour of Home</em> (2014)</li>
+          <li>British Press</li>
+          <li>Finnish Press</li>
+          <li>International Press</li>
+          <li>Frozen Lakes — film &amp; TV</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         VISIT
+    ============================================================ -->
+    <section class="section visit" id="visit" aria-labelledby="visit-title">
+      <div class="container visit-grid">
+
+        <div class="visit-map">
+          <svg viewBox="0 0 500 600" class="lapland-map" role="img" aria-labelledby="map-title">
+            <title id="map-title">Map of the Lapland region of Finland (actual administrative outline). The Arctic Circle (66&deg;33&prime;N) runs just south of Rovaniemi. Three airports serve the area &mdash; Enonteki&ouml; (ENF) beside Hetta, Kittil&auml; (KTT), and Rovaniemi (RVN); hover or tap each plane for details.</title>
+            <defs>
+              <linearGradient id="snowGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#E6ECF5"/>
+              </linearGradient>
+              <linearGradient id="arcticBand" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#7FD8A6" stop-opacity="0.22"/><stop offset="100%" stop-color="#7FD8A6" stop-opacity="0"/>
+              </linearGradient>
+              <filter id="softShadow" x="-12%" y="-12%" width="124%" height="124%">
+                <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0B1E2D" flood-opacity="0.10"/>
+              </filter>
+              <filter id="tipShadow" x="-20%" y="-20%" width="140%" height="150%">
+                <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0B1E2D" flood-opacity="0.35"/>
+              </filter>
+              <clipPath id="finClip"><path d="M 64.0 166.4 L 74.2 170.6 L 78.3 175.9 L 77.5 178.7 L 75.6 179.2 L 77.9 183.0 L 76.9 183.7 L 81.6 183.3 L 91.0 192.0 L 93.5 197.2 L 97.1 197.0 L 97.9 198.7 L 98.6 204.6 L 106.2 207.6 L 109.6 211.4 L 109.1 213.0 L 109.9 215.1 L 116.7 215.7 L 121.3 221.0 L 120.9 222.2 L 121.5 224.4 L 122.7 226.5 L 134.7 226.3 L 134.5 230.1 L 138.1 228.0 L 139.4 230.5 L 143.5 232.5 L 146.1 231.2 L 146.4 233.0 L 149.9 236.3 L 154.2 236.5 L 154.2 238.8 L 162.5 244.3 L 163.3 248.5 L 165.9 250.6 L 165.9 255.1 L 166.7 255.7 L 165.9 257.4 L 166.3 262.0 L 170.5 259.9 L 172.3 260.7 L 175.6 271.2 L 181.3 275.5 L 182.8 279.0 L 185.9 280.3 L 186.4 282.3 L 185.6 284.8 L 180.6 288.1 L 179.1 292.4 L 178.9 295.2 L 179.7 297.8 L 179.1 307.0 L 179.7 307.7 L 179.7 310.9 L 182.3 315.5 L 181.5 317.2 L 181.5 319.7 L 178.2 321.5 L 179.3 324.0 L 175.8 329.4 L 179.8 333.5 L 181.8 331.9 L 190.3 335.2 L 188.5 339.7 L 189.2 340.5 L 189.4 343.5 L 190.7 344.7 L 188.7 350.4 L 182.4 352.5 L 181.8 356.3 L 183.7 358.2 L 182.0 362.0 L 186.0 368.9 L 186.7 372.7 L 189.3 377.7 L 194.2 384.4 L 194.3 388.1 L 197.1 391.7 L 199.4 398.1 L 198.9 401.8 L 196.1 400.8 L 196.3 403.3 L 194.9 404.2 L 196.0 408.5 L 194.3 415.4 L 195.1 419.5 L 194.0 425.4 L 191.2 427.6 L 191.5 429.6 L 189.0 430.5 L 188.6 433.8 L 185.9 436.1 L 185.6 439.2 L 187.4 443.1 L 186.1 446.7 L 185.7 452.0 L 188.9 463.0 L 196.5 466.6 L 196.8 467.7 L 196.2 469.1 L 197.4 472.1 L 197.2 475.2 L 201.4 483.0 L 201.3 487.0 L 204.2 490.7 L 204.1 493.6 L 205.6 497.4 L 204.5 498.5 L 205.7 502.3 L 204.6 506.1 L 206.4 511.6 L 206.6 518.3 L 204.8 533.3 L 205.7 556.4 L 223.9 548.5 L 244.0 523.8 L 246.3 518.8 L 251.0 515.8 L 254.2 510.0 L 269.9 510.0 L 284.5 501.6 L 284.4 511.6 L 304.6 514.1 L 310.6 514.1 L 316.7 511.2 L 316.8 512.9 L 318.4 512.8 L 317.7 510.8 L 320.3 511.1 L 324.5 506.0 L 323.8 505.5 L 326.7 499.6 L 331.1 494.6 L 330.6 494.3 L 333.4 489.5 L 338.1 491.3 L 339.8 490.7 L 340.9 487.9 L 343.2 487.3 L 344.8 493.4 L 348.3 499.9 L 347.4 501.0 L 365.5 503.8 L 376.9 499.1 L 376.7 494.6 L 373.8 488.7 L 371.4 487.3 L 372.4 485.2 L 371.3 483.0 L 373.9 482.4 L 372.9 484.6 L 378.1 482.2 L 382.4 484.5 L 386.1 483.0 L 385.5 479.3 L 386.8 478.7 L 381.3 475.8 L 382.1 474.3 L 380.5 469.9 L 384.9 469.1 L 384.9 466.5 L 386.9 464.1 L 385.7 462.0 L 386.2 460.9 L 385.7 460.3 L 386.8 459.3 L 385.8 457.6 L 386.2 456.8 L 383.8 456.0 L 382.8 457.6 L 381.9 455.6 L 380.0 455.4 L 377.9 448.7 L 378.5 447.6 L 378.3 443.5 L 380.3 441.8 L 379.8 440.5 L 382.9 440.4 L 384.1 432.9 L 406.2 440.9 L 406.2 438.4 L 418.5 438.4 L 412.4 421.8 L 410.8 420.7 L 410.1 416.8 L 401.9 402.4 L 400.2 401.3 L 400.7 400.2 L 398.4 394.9 L 397.4 385.5 L 398.9 380.1 L 416.3 350.6 L 415.9 350.1 L 416.6 347.6 L 421.4 344.9 L 420.2 343.9 L 432.6 325.6 L 436.0 309.9 L 421.9 296.5 L 408.9 268.4 L 382.1 255.8 L 373.8 220.3 L 384.5 200.4 L 388.2 186.2 L 375.1 184.5 L 373.1 181.4 L 393.3 167.3 L 388.4 161.1 L 389.4 149.4 L 404.7 131.5 L 409.3 123.1 L 402.7 106.5 L 401.3 100.7 L 372.6 87.9 L 369.7 84.7 L 370.3 81.5 L 363.1 77.3 L 356.1 67.7 L 355.2 59.6 L 346.7 62.5 L 341.5 61.4 L 339.2 63.0 L 338.1 66.7 L 334.3 67.2 L 328.3 71.3 L 329.4 73.2 L 329.1 74.0 L 319.0 78.4 L 316.3 75.5 L 312.7 76.0 L 311.6 73.3 L 306.4 74.8 L 304.8 72.8 L 297.3 74.9 L 294.2 79.3 L 294.6 80.6 L 293.3 84.1 L 287.7 88.1 L 287.9 90.4 L 285.4 94.0 L 276.8 99.6 L 273.9 104.0 L 276.4 105.6 L 277.3 109.5 L 275.7 113.4 L 271.9 115.6 L 273.3 117.9 L 272.1 121.7 L 272.8 123.4 L 271.6 124.3 L 270.0 129.1 L 272.2 131.9 L 270.8 133.7 L 271.0 135.4 L 268.7 137.4 L 267.9 140.5 L 268.1 144.0 L 266.5 146.4 L 266.9 150.7 L 266.1 152.3 L 268.1 157.7 L 267.2 161.3 L 267.3 164.4 L 269.3 171.3 L 267.3 173.7 L 263.5 183.8 L 260.2 184.4 L 257.8 182.5 L 254.5 183.9 L 245.1 193.4 L 243.6 199.0 L 244.0 202.0 L 243.2 203.8 L 243.5 209.9 L 241.6 212.0 L 235.6 213.5 L 235.1 218.7 L 233.3 218.0 L 230.4 210.3 L 223.5 205.6 L 209.5 200.9 L 205.6 198.1 L 205.8 194.4 L 202.6 195.4 L 198.9 190.5 L 194.5 189.6 L 190.8 191.4 L 189.0 198.4 L 186.8 203.1 L 177.6 204.5 L 166.9 211.1 L 162.1 204.8 L 152.5 205.0 L 142.1 199.1 L 135.7 202.0 L 134.4 190.5 L 128.6 181.1 L 127.9 177.2 L 106.4 144.0 L 92.7 140.4 L 81.9 149.6 L 81.2 152.8 L 83.9 160.0 L 86.0 161.9 L 84.0 168.9 L 70.6 160.2 L 64.0 166.4 Z"/></clipPath>
+            </defs>
+
+            <text x="150" y="38" class="map-country" text-anchor="middle">NORWAY</text>
+            <text x="40"  y="338" class="map-country" text-anchor="middle">SWEDEN</text>
+            <text x="468" y="250" class="map-country" text-anchor="middle">RUSSIA</text>
+
+            <path d="M 64.0 166.4 L 74.2 170.6 L 78.3 175.9 L 77.5 178.7 L 75.6 179.2 L 77.9 183.0 L 76.9 183.7 L 81.6 183.3 L 91.0 192.0 L 93.5 197.2 L 97.1 197.0 L 97.9 198.7 L 98.6 204.6 L 106.2 207.6 L 109.6 211.4 L 109.1 213.0 L 109.9 215.1 L 116.7 215.7 L 121.3 221.0 L 120.9 222.2 L 121.5 224.4 L 122.7 226.5 L 134.7 226.3 L 134.5 230.1 L 138.1 228.0 L 139.4 230.5 L 143.5 232.5 L 146.1 231.2 L 146.4 233.0 L 149.9 236.3 L 154.2 236.5 L 154.2 238.8 L 162.5 244.3 L 163.3 248.5 L 165.9 250.6 L 165.9 255.1 L 166.7 255.7 L 165.9 257.4 L 166.3 262.0 L 170.5 259.9 L 172.3 260.7 L 175.6 271.2 L 181.3 275.5 L 182.8 279.0 L 185.9 280.3 L 186.4 282.3 L 185.6 284.8 L 180.6 288.1 L 179.1 292.4 L 178.9 295.2 L 179.7 297.8 L 179.1 307.0 L 179.7 307.7 L 179.7 310.9 L 182.3 315.5 L 181.5 317.2 L 181.5 319.7 L 178.2 321.5 L 179.3 324.0 L 175.8 329.4 L 179.8 333.5 L 181.8 331.9 L 190.3 335.2 L 188.5 339.7 L 189.2 340.5 L 189.4 343.5 L 190.7 344.7 L 188.7 350.4 L 182.4 352.5 L 181.8 356.3 L 183.7 358.2 L 182.0 362.0 L 186.0 368.9 L 186.7 372.7 L 189.3 377.7 L 194.2 384.4 L 194.3 388.1 L 197.1 391.7 L 199.4 398.1 L 198.9 401.8 L 196.1 400.8 L 196.3 403.3 L 194.9 404.2 L 196.0 408.5 L 194.3 415.4 L 195.1 419.5 L 194.0 425.4 L 191.2 427.6 L 191.5 429.6 L 189.0 430.5 L 188.6 433.8 L 185.9 436.1 L 185.6 439.2 L 187.4 443.1 L 186.1 446.7 L 185.7 452.0 L 188.9 463.0 L 196.5 466.6 L 196.8 467.7 L 196.2 469.1 L 197.4 472.1 L 197.2 475.2 L 201.4 483.0 L 201.3 487.0 L 204.2 490.7 L 204.1 493.6 L 205.6 497.4 L 204.5 498.5 L 205.7 502.3 L 204.6 506.1 L 206.4 511.6 L 206.6 518.3 L 204.8 533.3 L 205.7 556.4 L 223.9 548.5 L 244.0 523.8 L 246.3 518.8 L 251.0 515.8 L 254.2 510.0 L 269.9 510.0 L 284.5 501.6 L 284.4 511.6 L 304.6 514.1 L 310.6 514.1 L 316.7 511.2 L 316.8 512.9 L 318.4 512.8 L 317.7 510.8 L 320.3 511.1 L 324.5 506.0 L 323.8 505.5 L 326.7 499.6 L 331.1 494.6 L 330.6 494.3 L 333.4 489.5 L 338.1 491.3 L 339.8 490.7 L 340.9 487.9 L 343.2 487.3 L 344.8 493.4 L 348.3 499.9 L 347.4 501.0 L 365.5 503.8 L 376.9 499.1 L 376.7 494.6 L 373.8 488.7 L 371.4 487.3 L 372.4 485.2 L 371.3 483.0 L 373.9 482.4 L 372.9 484.6 L 378.1 482.2 L 382.4 484.5 L 386.1 483.0 L 385.5 479.3 L 386.8 478.7 L 381.3 475.8 L 382.1 474.3 L 380.5 469.9 L 384.9 469.1 L 384.9 466.5 L 386.9 464.1 L 385.7 462.0 L 386.2 460.9 L 385.7 460.3 L 386.8 459.3 L 385.8 457.6 L 386.2 456.8 L 383.8 456.0 L 382.8 457.6 L 381.9 455.6 L 380.0 455.4 L 377.9 448.7 L 378.5 447.6 L 378.3 443.5 L 380.3 441.8 L 379.8 440.5 L 382.9 440.4 L 384.1 432.9 L 406.2 440.9 L 406.2 438.4 L 418.5 438.4 L 412.4 421.8 L 410.8 420.7 L 410.1 416.8 L 401.9 402.4 L 400.2 401.3 L 400.7 400.2 L 398.4 394.9 L 397.4 385.5 L 398.9 380.1 L 416.3 350.6 L 415.9 350.1 L 416.6 347.6 L 421.4 344.9 L 420.2 343.9 L 432.6 325.6 L 436.0 309.9 L 421.9 296.5 L 408.9 268.4 L 382.1 255.8 L 373.8 220.3 L 384.5 200.4 L 388.2 186.2 L 375.1 184.5 L 373.1 181.4 L 393.3 167.3 L 388.4 161.1 L 389.4 149.4 L 404.7 131.5 L 409.3 123.1 L 402.7 106.5 L 401.3 100.7 L 372.6 87.9 L 369.7 84.7 L 370.3 81.5 L 363.1 77.3 L 356.1 67.7 L 355.2 59.6 L 346.7 62.5 L 341.5 61.4 L 339.2 63.0 L 338.1 66.7 L 334.3 67.2 L 328.3 71.3 L 329.4 73.2 L 329.1 74.0 L 319.0 78.4 L 316.3 75.5 L 312.7 76.0 L 311.6 73.3 L 306.4 74.8 L 304.8 72.8 L 297.3 74.9 L 294.2 79.3 L 294.6 80.6 L 293.3 84.1 L 287.7 88.1 L 287.9 90.4 L 285.4 94.0 L 276.8 99.6 L 273.9 104.0 L 276.4 105.6 L 277.3 109.5 L 275.7 113.4 L 271.9 115.6 L 273.3 117.9 L 272.1 121.7 L 272.8 123.4 L 271.6 124.3 L 270.0 129.1 L 272.2 131.9 L 270.8 133.7 L 271.0 135.4 L 268.7 137.4 L 267.9 140.5 L 268.1 144.0 L 266.5 146.4 L 266.9 150.7 L 266.1 152.3 L 268.1 157.7 L 267.2 161.3 L 267.3 164.4 L 269.3 171.3 L 267.3 173.7 L 263.5 183.8 L 260.2 184.4 L 257.8 182.5 L 254.5 183.9 L 245.1 193.4 L 243.6 199.0 L 244.0 202.0 L 243.2 203.8 L 243.5 209.9 L 241.6 212.0 L 235.6 213.5 L 235.1 218.7 L 233.3 218.0 L 230.4 210.3 L 223.5 205.6 L 209.5 200.9 L 205.6 198.1 L 205.8 194.4 L 202.6 195.4 L 198.9 190.5 L 194.5 189.6 L 190.8 191.4 L 189.0 198.4 L 186.8 203.1 L 177.6 204.5 L 166.9 211.1 L 162.1 204.8 L 152.5 205.0 L 142.1 199.1 L 135.7 202.0 L 134.4 190.5 L 128.6 181.1 L 127.9 177.2 L 106.4 144.0 L 92.7 140.4 L 81.9 149.6 L 81.2 152.8 L 83.9 160.0 L 86.0 161.9 L 84.0 168.9 L 70.6 160.2 L 64.0 166.4 Z" fill="url(#snowGrad)" stroke="#003082" stroke-width="1.6" stroke-linejoin="round" filter="url(#softShadow)"/>
+            <g clip-path="url(#finClip)"><rect x="0" y="0" width="500" height="425" fill="url(#arcticBand)"/></g>
+
+            <line x1="34" y1="425.0" x2="470" y2="425.0" class="map-arctic-line"/>
+            <text x="36" y="418.0" class="map-arctic-label">ARCTIC CIRCLE &middot; 66&deg;33&prime;N</text>
+
+            <line x1="267.5" y1="431.1" x2="185.0" y2="236.3" class="map-route-line"/>
+            <line x1="232.9" y1="307.1" x2="185.0" y2="236.3" class="map-route-line"/>
+
+            <!-- Hetta — the kennel (destination) -->
+            <g transform="translate(185.0 236.3)">
+              <circle r="28" fill="#E8A055" opacity="0.15">
+                <animate attributeName="r" values="24;33;24" dur="3s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0.15;0.05;0.15" dur="3s" repeatCount="indefinite"/>
+              </circle>
+              <circle r="16" fill="#E8A055" opacity="0.30"/><circle r="8.5" fill="#E8A055"/><circle r="3" fill="#0B1E2D"/>
+            </g>
+            <text x="199.0" y="241.3" class="map-city map-city-primary">HETTA</text>
+            <text x="199.0" y="255.3" class="map-meta">the kennel &middot; 68.4&deg;N</text>
+
+            <!-- Airports (hover/tap a plane for details; links to Finavia) -->
+            <a href="https://www.finavia.fi/en/airports/rovaniemi" target="_blank" rel="noopener noreferrer" aria-label="Rovaniemi Airport (RVN / EFRO), about 4 hours from Hetta — opens Finavia website">
+              <g class="airport">
+                <circle class="airport-disc" cx="267.5" cy="431.1" r="11"/>
+                <text class="airport-ico" x="267.5" y="435.1">&#9992;</text>
+                <g class="airport-tip" transform="translate(189.5 347.1)">
+                  <rect class="tip-box" x="0" y="0" width="156" height="72" rx="9"/>
+                  <text class="tip-name" x="13" y="22">Rovaniemi Airport</text>
+                  <text class="tip-meta" x="13" y="39">IATA RVN &middot; ICAO EFRO</text>
+                  <text class="tip-meta" x="13" y="54">~4 hrs from Hetta</text>
+                  <text class="tip-link" x="13" y="66">finavia.fi &#8599;</text>
+                </g>
+              </g>
+            </a>
+            <a href="https://www.finavia.fi/en/airports/kittila" target="_blank" rel="noopener noreferrer" aria-label="Kittilä Airport (KTT / EFKT), about 2 hours from Hetta — opens Finavia website">
+              <g class="airport">
+                <circle class="airport-disc" cx="232.9" cy="307.1" r="11"/>
+                <text class="airport-ico" x="232.9" y="311.1">&#9992;</text>
+                <g class="airport-tip" transform="translate(248.9 271.1)">
+                  <rect class="tip-box" x="0" y="0" width="156" height="72" rx="9"/>
+                  <text class="tip-name" x="13" y="22">Kittilä Airport</text>
+                  <text class="tip-meta" x="13" y="39">IATA KTT &middot; ICAO EFKT</text>
+                  <text class="tip-meta" x="13" y="54">~2 hrs from Hetta</text>
+                  <text class="tip-link" x="13" y="66">finavia.fi &#8599;</text>
+                </g>
+              </g>
+            </a>
+            <a href="https://www.finavia.fi/en/airports/enontekio" target="_blank" rel="noopener noreferrer" aria-label="Enontekiö Airport (ENF / EFET), 10 min from Hetta — opens Finavia website">
+              <g class="airport">
+                <circle class="airport-disc" cx="167.0" cy="210.3" r="11"/>
+                <text class="airport-ico" x="167.0" y="214.3">&#9992;</text>
+                <g class="airport-tip" transform="translate(165.0 126.3)">
+                  <rect class="tip-box" x="0" y="0" width="156" height="72" rx="9"/>
+                  <text class="tip-name" x="13" y="22">Enontekiö Airport</text>
+                  <text class="tip-meta" x="13" y="39">IATA ENF &middot; ICAO EFET</text>
+                  <text class="tip-meta" x="13" y="54">10 min from Hetta</text>
+                  <text class="tip-link" x="13" y="66">finavia.fi &#8599;</text>
+                </g>
+              </g>
+            </a>
+
+            <g transform="translate(450 70)">
+              <circle r="20" fill="#FFFFFF" stroke="#0B1E2D" stroke-width="1.4"/>
+              <path d="M0 -15L4 0 0 15 -4 0z" fill="#0B1E2D" opacity="0.25"/><path d="M0 -15L4 0 0 -2z" fill="#E8A055"/>
+              <text x="0" y="-26" class="map-compass">N</text>
+            </g>
+            <g transform="translate(40 575)" class="map-scale">
+              <line x1="0" y1="0" x2="93.0" y2="0" stroke="#0B1E2D" stroke-width="1.5"/>
+              <line x1="0" y1="-3" x2="0" y2="3" stroke="#0B1E2D" stroke-width="1.5"/>
+              <line x1="93.0" y1="-3" x2="93.0" y2="3" stroke="#0B1E2D" stroke-width="1.5"/>
+              <text x="46.5" y="14" text-anchor="middle">100 km</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="visit-info">
+          <p class="eyebrow">Visit Hetta</p>
+          <h2 id="visit-title" class="section-title section-title-sm">
+            Where we are. <em>How to find us.</em>
+          </h2>
+
+          <div class="info-block info-block--live">
+            <h3>Right now in Hetta</h3>
+            <ul class="live-conditions">
+              <li><span class="lc-label">Temperature</span><span class="lc-value js-live-temp">···</span></li>
+              <li><span class="lc-label">Snow depth</span><span class="lc-value js-live-snow">···</span></li>
+            </ul>
+            <p class="lc-source">Live · updated <span class="js-live-stamp">—</span></p>
+          </div>
+
+          <div class="info-block">
+            <h3>When to come</h3>
+            <p><strong>Winter:</strong> December – April. Dogsled season. Deep snow, short days, aurora often.<br/>
+               <strong>Summer:</strong> June – August. Midnight sun, hiking with the dogs, no biting cold.</p>
+          </div>
+
+          <div class="info-block">
+            <h3>Getting here</h3>
+            <p><strong>Enontekiö (ENF)</strong> in winter — 10 min by shuttle. <strong>Kittilä (KTT)</strong> year-round — 2 hrs by bus (twice daily). <strong>Rovaniemi (RVN)</strong> — 4+ hrs, more flight options. We can arrange the pickup.</p>
+          </div>
+
+          <div class="info-block">
+            <h3>What to pack</h3>
+            <ul class="pack-list">
+              <li><span class="pack-bullet">❄</span> Thermal base layers (we'll loan the rest)</li>
+              <li><span class="pack-bullet">❄</span> Warm woollen socks &mdash; bring more than you think</li>
+              <li><span class="pack-bullet">❄</span> Liner gloves for under the big ones</li>
+              <li><span class="pack-bullet">❄</span> A buff or scarf for face protection</li>
+              <li><span class="pack-bullet">❄</span> A sense of humour about the cold</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BOOKING CTA
+    ============================================================ -->
+    <section class="section book" id="book" aria-labelledby="book-title">
+      <div class="container">
+        <div class="book-panel">
+          <div class="book-text">
+            <p class="eyebrow eyebrow-light">Ready when you are</p>
+            <h2 id="book-title">Harness up.</h2>
+            <p>Tell us when, and which trail's calling. We'll come back with dates, dogs, and everything you need.</p>
+            <ul class="book-contact">
+              <li>
+                <span class="book-contact-label">Visit</span>
+                <span>Hetantie 211, 99400 Enontekiö, Finland<br/><em class="w3w">///remand.elbows.impulse</em></span>
+              </li>
+              <li>
+                <span class="book-contact-label">Call</span>
+                <span><a href="tel:+358166415900">+358 16 641 5900</a><br/><a href="tel:+358403532076">+358 40 353 2076</a> <em>(mob)</em></span>
+              </li>
+              <li>
+                <span class="book-contact-label">Email</span>
+                <span><a href="mailto:info@hettahuskies.com">info@hettahuskies.com</a></span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="book-form" id="bookForm" novalidate>
+            <label class="book-field">
+              <span>Tour</span>
+              <select name="tour" required>
+                <option value="">Choose a trail…</option>
+                <option>Magic of Winter (½ day, 20 km)</option>
+                <option>Call of the Wild (1 day, 30 km)</option>
+                <option>2-Day Polar Tour</option>
+                <option>3-Day Taiga Tour</option>
+                <option>5-Day Wilderness Safari</option>
+                <option>Northern Lights by Dogsled (evening)</option>
+                <option>Snowmobile Tours</option>
+                <option>Summer Multi-activity (Jun–Aug)</option>
+              </select>
+            </label>
+
+            <label class="book-field">
+              <span>When</span>
+              <select name="month" required>
+                <option value="">Pick a month…</option>
+                <option>December</option><option>January</option><option>February</option>
+                <option>March</option><option>April</option><option>June</option>
+                <option>July</option><option>August</option><option>September</option>
+              </select>
+            </label>
+
+            <label class="book-field book-field-email">
+              <span>Email</span>
+              <input type="email" name="email" placeholder="you@somewhere.warm" required />
+            </label>
+
+            <button type="submit" class="btn btn-primary btn-block">Request dates</button>
+
+            <p class="book-success" role="status" hidden>
+              ✓ Got it — we'll be in touch within a day. Tell the dogs we said hi.
+            </p>
+
+            <p class="book-divider"><span>or</span></p>
+
+            <a href="https://fareharbor.com/embeds/book/hettahuskies/?full-items=yes&amp;u=15a3b3a7-5a78-4e6a-be76-cab3af4ada57&amp;from-ssl=no" target="_blank" rel="noopener noreferrer" class="btn btn-block book-fh">Book instantly on FareHarbor <span aria-hidden="true">→</span></a>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#top" class="brand brand-light">
+            <picture><source type="image/webp" srcset="assets/img/logo.webp" /><img class="brand-logo brand-logo--light" src="assets/img/logo.png" alt="Hetta Huskies" width="333" height="86" /></picture>
+          </a>
+          <p class="footer-tag">Sled dogs, real wilderness, eighteen winters in.</p>
+          <p class="footer-coords">N 68°23′07.1″ &nbsp;·&nbsp; E 23°53′58.7″<br/>Lapland · Arctic Finland</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <div>
+            <h4>Adventures</h4>
+            <a href="#tours">Day safaris</a>
+            <a href="#tours">Multi-day</a>
+            <a href="#tours">Aurora chase</a>
+            <a href="#tours">Summer</a>
+          </div>
+          <div>
+            <h4>The farm</h4>
+            <a href="#dogs">Meet the dogs</a>
+            <a href="#facts">Husky facts</a>
+            <a href="#stay">Stay with us</a>
+            <a href="#story">Our story</a>
+            <a href="#visit">Visit Hetta</a>
+          </div>
+          <div>
+            <h4>Stay in touch</h4>
+            <a href="https://www.instagram.com/hettahuskies/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.facebook.com/pages/CAPE-LAPLAND-HETTA-HUSKIES/85802944125" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="https://www.youtube.com/user/CapeLapland" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://medium.com/hetta-huskies" target="_blank" rel="noopener noreferrer">Read the blog</a>
+            <a href="https://fi.pinterest.com/hettahuskies/" target="_blank" rel="noopener noreferrer">Pinterest</a>
+            <a href="mailto:info@hettahuskies.com">Email us</a>
+          </div>
+        </nav>
+
+        <div class="footer-news">
+          <h4>Letters from the kennel</h4>
+          <p>Occasional, never spammy. New pups, new trails, when the snow comes.</p>
+          <form class="news-form" id="newsForm" novalidate>
+            <input type="email" name="email" placeholder="you@example.com" aria-label="Email address" autocomplete="email" required />
+            <button type="submit">Join</button>
+          </form>
+          <p class="news-success" id="newsSuccess" hidden role="status">✓ One sec — your email client should be opening.</p>
+          <p class="news-mini">No spam, ever. Just dogs, snow, and good light.</p>
+        </div>
+      </div>
+
+      <div class="partners">
+        <span class="partners-label">We work with</span>
+        <span>Campfire Adventures</span><span>·</span>
+        <span>Timetours</span><span>·</span>
+        <span>Fintouring</span><span>·</span>
+        <span>Aventure Arctique</span><span>·</span>
+        <span>Spice UK</span><span>·</span>
+        <span>Student Adventures</span>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; CAPE Lapland Oy · Hetantie 211, 99400 Enontekiö, Finland · Mushing since 2008</p>
+        <p class="footer-host">Built by <a class="credit-vtero" href="https://eu.vtero.ai/" target="_blank" rel="noopener noreferrer" aria-label="Vtero.ai"><img src="assets/img/vtero-logo-wide.svg" alt="Vtero.ai" /></a> <span class="footer-dot">&middot;</span> Hosted by <a href="https://linqai.com" target="_blank" rel="noopener noreferrer">LinqProtocol</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cookie consent — controls Google Analytics via Consent Mode v2 -->
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie notice" hidden>
+    <p class="cookie-text">We use a couple of cookies for anonymous analytics to make this site better. Your call.</p>
+    <div class="cookie-actions">
+      <button type="button" class="btn btn-ghost btn-sm" id="cookieDecline">Decline</button>
+      <button type="button" class="btn btn-primary btn-sm" id="cookieAccept">Accept</button>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var b = document.getElementById('cookieBanner'); if (!b) return;
+      var stored = null; try { stored = localStorage.getItem('hh_consent'); } catch (e) {}
+      if (!stored) b.hidden = false;
+      function choose(v) {
+        try { localStorage.setItem('hh_consent', v); } catch (e) {}
+        if (window.gtag) gtag('consent', 'update', {
+          analytics_storage: v === 'granted' ? 'granted' : 'denied',
+          ad_user_data: v === 'granted' ? 'granted' : 'denied',
+          ad_personalization: 'denied', ad_storage: 'denied'
+        });
+        b.hidden = true;
+      }
+      document.getElementById('cookieAccept').addEventListener('click', function () { choose('granted'); });
+      document.getElementById('cookieDecline').addEventListener('click', function () { choose('denied'); });
+    })();
+  </script>
+
+  <script src="assets/js/main.js?v=11" defer></script>
+  <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a6d7eba9540e42ed9a9d732cd945fd05"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

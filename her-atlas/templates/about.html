@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RKB000WHF4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-RKB000WHF4');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>About — Her Atlas</title>
+  <meta name="description" content="How Her Atlas is sourced, who it's written for, and what's deliberately out of scope." />
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg" />
+  <link rel="apple-touch-icon" href="/static/icon-plain.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&display=swap" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', '"Segoe UI"', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
+            text:    ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Text"',    '"Segoe UI"', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
+          },
+          colors: {
+            ink: '#1A1A1A', subt: '#6e6e73', paper: '#ffffff', tint: '#f5f5f7',
+            hairline: '#d2d2d7', pink: '#D4537E', 'pink-dark': '#ED93B1',
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
+    body { font-feature-settings: "kern", "liga", "calt"; -webkit-font-smoothing: antialiased; padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+    @supports (padding: env(safe-area-inset-bottom)) {
+      .pb-safe { padding-bottom: max(1.25rem, env(safe-area-inset-bottom)); }
+    }
+    .display    { letter-spacing: -0.022em; line-height: 1.05; }
+    .subdisplay { letter-spacing: -0.015em; }
+    .text-balance { text-wrap: balance; }
+    .prose-her h2 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif; font-weight: 600; letter-spacing: -0.015em; }
+    .prose-her p, .prose-her li { color: #1A1A1A; line-height: 1.7; }
+    .prose-her a { color: #1A1A1A; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    .prose-her a:hover { color: #D4537E; }
+    .pill { display: inline-flex; align-items: center; padding: 0.2rem 0.55rem; font-size: 0.625rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; border-radius: 999px; white-space: nowrap; }
+    .pill-death         { background: #1d1d1f; color: #f5f5f7; }
+    .pill-physical-risk { background: #7c2d12; color: #ffffff; }
+    .pill-prison-long   { background: #d70015; color: #ffffff; }
+    .pill-prison-short  { background: #ff9500; color: #1d1d1f; }
+    .pill-fine          { background: #ffd60a; color: #5b3d00; }
+    .pill-harassment    { background: #c2185b; color: #ffffff; }
+    .pill-info          { background: #e3f2fd; color: #0d47a1; }
+    .pill-faux-pas      { background: #e5e5ea; color: #3a3a3c; }
+    .pill-gotcha        { background: #af52de; color: #ffffff; }
+    .tap { min-height: 44px; }
+  </style>
+</head>
+<body class="bg-paper text-ink font-text">
+
+  <!-- COMPACT HEADER -->
+  <header class="px-4 sm:px-6 pt-10 sm:pt-14 pb-8">
+    <div class="max-w-3xl mx-auto text-center">
+      <a href="/" class="inline-block" aria-label="Her Atlas — home">
+        <svg class="wm-svg block mx-auto h-10 sm:h-12 w-auto" viewBox="0 0 420 130" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Her Atlas">
+          <text class="wm-text" x="6" y="104" font-size="110" xml:space="preserve"
+                style="font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif; letter-spacing: 0.01em;"><tspan style="font-style: italic; font-weight: 400; fill: #D4537E;">Her</tspan><tspan style="font-weight: 600; fill: #1A1A1A;">Atlas</tspan></text>
+          <circle class="wm-dot-left"  cx="240" cy="14" r="3.6" fill="#D4537E"/>
+          <circle class="wm-dot-right" cx="265" cy="14" r="3.6" fill="#D4537E"/>
+        </svg>
+      </a>
+      <script>
+        (function () {
+          const DOT_Y_OFFSET = 24, DOT_GAP_RATIO = 0.18, A_INDEX = 3;
+          function placeDots() {
+            document.querySelectorAll('.wm-svg').forEach(svg => {
+              const t = svg.querySelector('.wm-text');
+              if (!t || typeof t.getExtentOfChar !== 'function') return;
+              try {
+                const ext = t.getExtentOfChar(A_INDEX);
+                const apexX = ext.x + ext.width / 2;
+                const cy = ext.y + DOT_Y_OFFSET;
+                const gap = ext.width * DOT_GAP_RATIO;
+                const dl = svg.querySelector('.wm-dot-left');
+                const dr = svg.querySelector('.wm-dot-right');
+                dl.setAttribute('cx', apexX - gap); dl.setAttribute('cy', cy);
+                dr.setAttribute('cx', apexX + gap); dr.setAttribute('cy', cy);
+              } catch (e) {}
+            });
+          }
+          if (document.fonts && document.fonts.ready) document.fonts.ready.then(placeDots);
+          else window.addEventListener('load', placeDots);
+        })();
+      </script>
+      <div class="mt-3 flex items-center justify-center gap-3 text-subt">
+        <span class="block h-px w-8 bg-hairline"></span>
+        <p class="font-text text-[10px] sm:text-[11px] font-semibold uppercase" style="letter-spacing: 0.26em;">About</p>
+        <span class="block h-px w-8 bg-hairline"></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- TITLE -->
+  <section class="px-4 sm:px-6 pb-8 sm:pb-10">
+    <div class="max-w-2xl mx-auto text-center">
+      <h1 class="font-display display text-3xl sm:text-4xl md:text-5xl font-semibold text-ink text-balance">How Her Atlas is built</h1>
+      <p class="mt-5 text-base sm:text-lg text-subt leading-relaxed subdisplay">
+        A women's-safety travel briefing is only useful if you can see where every claim came from. Here's the methodology, the sources, and what we deliberately leave out.
+      </p>
+    </div>
+  </section>
+
+  <!-- BODY -->
+  <article class="px-4 sm:px-6 pb-20">
+    <div class="max-w-2xl mx-auto prose-her space-y-12">
+
+      <section>
+        <h2 class="text-2xl sm:text-3xl font-semibold mb-4 text-balance">Who this is written for</h2>
+        <p>
+          A Western woman — US, UK, Canada, Australia, New Zealand, or Western Europe — mid-twenties to mid-fifties, often travelling solo or with one friend, visiting a country she doesn't know. She has a passport, a card, decent English, and not much else when she lands.
+        </p>
+        <p class="mt-4">
+          She is statistically among the highest-risk traveller profiles: visibly foreign, perceived to have money, and often assumed — often wrongly — to share local women's cultural defaults around availability and propriety. Every briefing is written from <em>her</em> starting point: what she'd assume from her own context versus what she should actually expect on the ground.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl sm:text-3xl font-semibold mb-4 text-balance">Where the data comes from</h2>
+        <p>
+          Every law item and every safety claim cites a source. Each briefing item carries a link to the source it came from — embassy advisory, local women's-rights organisation, peer-reviewed study, government statistic, or news report. If a claim can't be verified, it's omitted rather than guessed.
+        </p>
+        <p class="mt-4">Primary sources we lean on:</p>
+        <ul class="list-disc pl-5 mt-3 space-y-1.5">
+          <li><strong>UK FCDO</strong> — gov.uk foreign-travel-advice</li>
+          <li><strong>US State Department</strong> — travel.state.gov</li>
+          <li><strong>Smartraveller</strong> — Australian DFAT</li>
+          <li><strong>Travel.gc.ca</strong> — Canadian travel advisories</li>
+          <li><strong>SafeTravel</strong> — New Zealand</li>
+          <li>Local women's organisations (e.g. HarassMap Egypt) and embassy reports</li>
+          <li>Official destination-country government sites for the relevant law</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl sm:text-3xl font-semibold mb-4 text-balance">What's in a briefing</h2>
+        <p>Twelve research cells per country, folded into seven sections in the order a woman would read them:</p>
+        <ol class="list-decimal pl-5 mt-3 space-y-1.5">
+          <li><strong>Local women report</strong> — documented harassment, assault, drink-spiking patterns.</li>
+          <li><strong>Local women suggest</strong> — which apps, which neighbourhoods, which protocols.</li>
+          <li><strong>Dress code</strong> — legal, religious, and social layers, by venue.</li>
+          <li><strong>Period &amp; contraception</strong> — specific brand names, where to buy, prescription rules.</li>
+          <li><strong>Local attitudes</strong> — how a visibly-Western woman is read here.</li>
+          <li><strong>Legal pitfalls</strong> — drug laws, photo bans, dress laws, prescription import.</li>
+          <li><strong>Health &amp; medical</strong> — tap water, vaccines, gynaecologist access.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2 class="text-2xl sm:text-3xl font-semibold mb-4 text-balance">What's deliberately out of scope</h2>
+        <ul class="list-disc pl-5 space-y-2">
+          <li>
+            <strong>Abortion access.</strong> Country-by-country rules change too quickly, depend on too many personal medical factors, and carry consequences too severe for a general briefing to handle well. Speak to a clinic or a reproductive-rights helpline before you travel.
+          </li>
+          <li>
+            <strong>Visa rules.</strong> Use your government's official site for your passport — those rules shift constantly and are too specific to your nationality.
+          </li>
+          <li>
+            <strong>"Be respectful of the culture" platitudes.</strong> Replaced with the specific action: <em>"Do not photograph the King's image."</em>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl sm:text-3xl font-semibold mb-4 text-balance">How severity is rated</h2>
+        <p>
+          Each item is tagged with the <em>worst legal penalty</em> a tourist would realistically face under actual sentencing practice — not the statutory maximum, not the physical worst case. Reckless driving is tagged "short prison" or "fine", never "death," even if accidents are fatal, because the law does not impose capital punishment for the violation.
+        </p>
+        <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3 text-sm">
+          <div class="grid grid-cols-[7.5rem_1fr] gap-3 items-center"><span class="pill pill-death justify-self-start">Death penalty</span><span class="text-subt">capital risk under actual sentencing</span></div>
+          <div class="grid grid-cols-[7.5rem_1fr] gap-3 items-center"><span class="pill pill-physical-risk justify-self-start">Physical risk</span><span class="text-subt">serious physical hazard (rabies, methanol, accidents)</span></div>
+          <div class="grid grid-cols-[7.5rem_1fr] gap-3 items-center"><span class="pill pill-prison-long justify-self-start">Long prison</span><span class="text-subt">5+ years realistic</span></div>
+          <div class="grid grid-cols-[7.5rem_1fr] gap-3 items-center"><span class="pill pill-prison-short justify-self-start">Short prison</span><span class="text-subt">under 5 years</span></div>
+          <div class="grid grid-cols-[7.5rem_1fr] gap-3 items-center"><span class="pill pill-fine justify-self-start">Fine</span><span class="text-subt">fine, deportation, denied entry</span></div>
+          <div class="grid grid-cols-[7.5rem_1fr] gap-3 items-center"><span class="pill pill-harassment justify-self-start">Harassment</span><span class="text-subt">documented assault/harassment risk</span></div>
+          <div class="grid grid-cols-[7.5rem_1fr] gap-3 items-center"><span class="pill pill-info justify-self-start">Info</span><span class="text-subt">practical info, no risk attached</span></div>
+          <div class="grid grid-cols-[7.5rem_1fr] gap-3 items-center"><span class="pill pill-faux-pas justify-self-start">Faux pas</span><span class="text-subt">social friction, no legal consequence</span></div>
+          <div class="grid grid-cols-[7.5rem_1fr] gap-3 items-center"><span class="pill pill-gotcha justify-self-start">Hidden gotcha</span><span class="text-subt">rule even locals forget</span></div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="text-2xl sm:text-3xl font-semibold mb-4 text-balance">Limits</h2>
+        <p>
+          This is a guide. Laws change, advisories update, and individual circumstances vary. Before you travel, verify legal questions with the destination country's embassy or your government's official travel advisory — both are linked from every relevant item in the briefing.
+        </p>
+        <p class="mt-4">
+          Briefings are generated by Claude (Anthropic), grounded by web search against the sources above, and reviewed for severity tagging. The tool is editorial scaffolding around primary sources — not a replacement for them.
+        </p>
+      </section>
+
+      <div class="pt-6 text-center">
+        <a href="/" class="inline-flex items-center justify-center gap-2 rounded-full bg-ink text-paper px-6 py-3 tap text-base font-semibold hover:opacity-90 active:opacity-80 transition no-underline">
+          Browse briefings
+        </a>
+      </div>
+
+    </div>
+  </article>
+
+  <footer class="bg-tint">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-8 pb-safe text-xs text-subt flex items-baseline justify-between gap-4 flex-wrap border-t border-hairline">
+      <p class="max-w-md leading-relaxed">
+        Guide only — verify legal questions with the destination country's embassy or your
+        government's official travel advisory before you travel.
+      </p>
+      <p><a href="/" class="hover:text-ink transition">← Briefings</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

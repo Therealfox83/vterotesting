@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.hettahuskies.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hettahuskies.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hettahuskies.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hettahuskies.com/deu/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hettahuskies.com/fin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hettahuskies.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hettahuskies.com/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.hettahuskies.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hettahuskies.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hettahuskies.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hettahuskies.com/deu/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hettahuskies.com/fin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hettahuskies.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hettahuskies.com/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.hettahuskies.com/deu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hettahuskies.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hettahuskies.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hettahuskies.com/deu/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hettahuskies.com/fin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hettahuskies.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hettahuskies.com/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.hettahuskies.com/fin/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hettahuskies.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hettahuskies.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hettahuskies.com/deu/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hettahuskies.com/fin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hettahuskies.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hettahuskies.com/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.hettahuskies.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hettahuskies.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.hettahuskies.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hettahuskies.com/deu/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://www.hettahuskies.com/fin/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.hettahuskies.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hettahuskies.com/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.hettahuskies.com/adopt-a-retiree/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.hettahuskies.com/sponsor-a-husky/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.hettahuskies.com/summer-foster/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>

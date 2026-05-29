@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 130" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Her Atlas">
+  <style>
+    .wm   { font-family: 'Cormorant Garamond', 'Cormorant Infant', 'Cormorant', Georgia, 'Times New Roman', serif; }
+    .her  { font-style: italic; font-weight: 400; fill: #D4537E; letter-spacing: 0.01em; }
+    .atlas{ font-weight: 600; fill: #1A1A1A; letter-spacing: 0.01em; }
+  </style>
+  <text class="wm" x="6" y="104" font-size="110" xml:space="preserve"><tspan class="her">Her </tspan><tspan class="atlas">Atlas</tspan></text>
+  <!-- Two dots resting on the shoulders of the "A" in Atlas — "hands holding up the world".
+       Positions are tuned for Cormorant Garamond medium weight at this font-size.
+       If the typeface fails to load, the system-serif fallback A may sit a few px off; the
+       dots stay above the visual apex either way. -->
+  <circle cx="226" cy="14" r="3.4" fill="#D4537E"/>
+  <circle cx="252" cy="14" r="3.4" fill="#D4537E"/>
+</svg>

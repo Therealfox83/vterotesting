@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RKB000WHF4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-RKB000WHF4');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>Her Atlas — field intelligence for women travelling</title>
+  <meta name="description" content="Honest, sourced safety briefings for Western women travelling internationally — drawn from embassy advisories, local women's organisations, and published data." />
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg" />
+  <link rel="apple-touch-icon" href="/static/icon-plain.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Her Atlas — field intelligence for women travelling" />
+  <meta property="og:description" content="Travel safety briefings for women, sourced from embassies, local women's groups, and published data. Not vibes." />
+  <meta property="og:url" content="https://her-atlas.com/" />
+  <meta property="og:image" content="https://her-atlas.com/static/icon-dots.svg" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Her Atlas — field intelligence for women travelling" />
+  <meta name="twitter:description" content="Travel safety briefings for women, sourced from embassies, local women's groups, and published data." />
+  <meta name="twitter:image" content="https://her-atlas.com/static/icon-dots.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&display=swap" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', '"Segoe UI"', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
+            text:    ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Text"',    '"Segoe UI"', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
+          },
+          colors: {
+            ink:      '#1A1A1A',
+            subt:     '#6e6e73',
+            paper:    '#ffffff',
+            tint:     '#f5f5f7',
+            hairline: '#d2d2d7',
+            pink:     '#D4537E',
+            'pink-dark': '#ED93B1',
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
+    body { font-feature-settings: "kern", "liga", "calt"; -webkit-font-smoothing: antialiased; padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+    @supports (padding: env(safe-area-inset-bottom)) {
+      .pb-safe { padding-bottom: max(1.25rem, env(safe-area-inset-bottom)); }
+    }
+    .spin { animation: spin 0.9s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .fade-in { animation: fadein 0.3s ease-out; }
+    @keyframes fadein { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+    /* Apple-y tightly-tracked display headings */
+    .display    { letter-spacing: -0.022em; line-height: 1.05; }
+    .subdisplay { letter-spacing: -0.015em; }
+    .text-balance { text-wrap: balance; }
+
+    /* severity pills */
+    .pill { display: inline-flex; align-items: center; padding: 0.2rem 0.55rem; font-size: 0.625rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; border-radius: 999px; white-space: nowrap; }
+    .briefing-section > summary::-webkit-details-marker { display: none; }
+    .briefing-section > summary { list-style: none; }
+    .pill-death         { background: #1d1d1f; color: #f5f5f7; }
+    .pill-physical-risk { background: #7c2d12; color: #ffffff; }
+    .pill-prison-long   { background: #d70015; color: #ffffff; }
+    .pill-prison-short  { background: #ff9500; color: #1d1d1f; }
+    .pill-fine          { background: #ffd60a; color: #5b3d00; }
+    .pill-harassment    { background: #c2185b; color: #ffffff; }
+    .pill-info          { background: #e3f2fd; color: #0d47a1; }
+    .pill-faux-pas      { background: #e5e5ea; color: #3a3a3c; }
+    .pill-gotcha        { background: #af52de; color: #ffffff; }
+
+    /* item card */
+    .item-card { background: #ffffff; border: 1px solid #ebebed; border-radius: 14px; transition: transform 0.15s ease, box-shadow 0.15s ease; }
+    @media (hover: hover) {
+      .item-card:hover { transform: translateY(-1px); box-shadow: 0 4px 16px rgba(0,0,0,0.04); border-color: #d2d2d7; }
+    }
+
+    /* Top 5 list — gets its own visual weight */
+    .top5-card { background: #fff8e1; border: 1px solid #fce6a4; border-radius: 18px; padding: 1.25rem; }
+    @media (min-width: 640px) { .top5-card { padding: 1.75rem; } }
+    .top5-num { font-family: '-apple-system', BlinkMacSystemFont, sans-serif; font-size: 2rem; font-weight: 200; color: #1d1d1f; line-height: 1; min-width: 1.75rem; }
+    @media (min-width: 640px) { .top5-num { font-size: 2.5rem; } }
+
+    /* area headers */
+    .area-section { padding-top: 3rem; }
+    @media (min-width: 640px) { .area-section { padding-top: 4rem; } }
+
+    /* tap targets: ≥44px on mobile (Apple HIG) */
+    .tap { min-height: 44px; }
+
+    /* native select arrow */
+    select { background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none' stroke='%231d1d1f' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 1rem center; -webkit-appearance: none; appearance: none; padding-right: 2.5rem; font-size: 16px; /* prevents iOS zoom */ }
+
+    /* prevent overflow on long country names */
+    .truncate-balance { overflow-wrap: anywhere; word-break: keep-all; }
+  </style>
+</head>
+<body class="bg-paper text-ink font-text">
+
+  <!-- HERO ====================================================== -->
+  <section class="px-4 sm:px-6 pt-16 sm:pt-24 pb-10 sm:pb-16 text-center">
+    <div class="max-w-4xl mx-auto">
+      <!-- Her Atlas wordmark — inline SVG so Cormorant Garamond applies; dots positioned by JS against the A's rendered geometry. -->
+      <svg class="wm-svg block mx-auto h-16 sm:h-20 md:h-24 w-auto" viewBox="0 0 420 130" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Her Atlas">
+        <text class="wm-text" x="6" y="104" font-size="110" xml:space="preserve"
+              style="font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif; letter-spacing: 0.01em;"><tspan style="font-style: italic; font-weight: 400; fill: #D4537E;">Her</tspan><tspan style="font-weight: 600; fill: #1A1A1A;">Atlas</tspan></text>
+        <!-- Initial positions are fallbacks; JS recentres them on the A's actual top + apex centre after fonts load. -->
+        <circle class="wm-dot-left"  cx="240" cy="14" r="3.6" fill="#D4537E"/>
+        <circle class="wm-dot-right" cx="265" cy="14" r="3.6" fill="#D4537E"/>
+      </svg>
+      <script>
+        /* Position the two dots on the actual rendered A glyph, after fonts load.
+           Dots straddle the apex: a few units BELOW the tip of the A so the
+           apex point sits between them, equidistant from the apex centre.
+           Tweakables:
+             DOT_Y_OFFSET   — SVG units below the A's apex (positive = lower)
+             DOT_GAP_RATIO  — each dot this fraction of the A's width from centre */
+        (function () {
+          const DOT_Y_OFFSET  = 24;
+          const DOT_GAP_RATIO = 0.18;
+          const A_INDEX       = 3;      // "Her" is 3 chars; A is index 3 in the combined <text> content
+
+          function placeDots() {
+            document.querySelectorAll('.wm-svg').forEach(svg => {
+              const t = svg.querySelector('.wm-text');
+              if (!t || typeof t.getExtentOfChar !== 'function') return;
+              try {
+                const ext   = t.getExtentOfChar(A_INDEX);
+                const apexX = ext.x + ext.width / 2;
+                const cy    = ext.y + DOT_Y_OFFSET;   // below the apex tip
+                const gap   = ext.width * DOT_GAP_RATIO;
+                const dl = svg.querySelector('.wm-dot-left');
+                const dr = svg.querySelector('.wm-dot-right');
+                dl.setAttribute('cx', apexX - gap); dl.setAttribute('cy', cy);
+                dr.setAttribute('cx', apexX + gap); dr.setAttribute('cy', cy);
+              } catch (e) { /* fallback positions stay */ }
+            });
+          }
+          if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(placeDots);
+          } else {
+            window.addEventListener('load', placeDots);
+          }
+        })();
+      </script>
+      <div class="mt-3 sm:mt-4 flex items-center justify-center gap-3 text-subt">
+        <span class="block h-px w-8 bg-hairline"></span>
+        <p class="font-text text-[10px] sm:text-[11px] font-semibold uppercase" style="letter-spacing: 0.26em;">Field intelligence for women travelling</p>
+        <span class="block h-px w-8 bg-hairline"></span>
+      </div>
+      <h1 class="mt-8 sm:mt-14 mx-auto font-display display text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-semibold text-ink text-center text-balance">Don't be naive.<br class="sm:hidden"> Don't be scared.<br class="sm:hidden"> Be informed.</h1>
+      <p class="mt-5 sm:mt-6 max-w-2xl mx-auto text-base sm:text-lg md:text-xl text-subt leading-relaxed subdisplay">
+        Most women travel without any trouble at all. Why risk being the exception? A little time spent knowing your destination is the difference between being caught out and seeing it coming.
+      </p>
+    </div>
+  </section>
+
+  <!-- FORM ====================================================== -->
+  <section class="px-4 sm:px-6 pb-8">
+    <div class="max-w-2xl mx-auto">
+
+      {% if ready_countries|length < 1 %}
+      <div class="rounded-2xl bg-amber-50 text-amber-900 border border-amber-100 px-5 py-4 leading-relaxed text-center mb-8">
+        <p class="font-semibold">The knowledge base is still building.</p>
+        <p class="text-sm mt-1 text-amber-800">No countries are fully briefed yet — check back shortly.</p>
+      </div>
+      {% endif %}
+
+      <form id="briefing-form" class="bg-tint rounded-3xl p-5 sm:p-8">
+        <label class="block">
+          <span class="block text-[11px] sm:text-xs font-semibold uppercase tracking-widest text-subt mb-2">Where are you going?</span>
+          <select id="dest-select" name="destination" required
+                  class="block w-full bg-white text-ink rounded-xl border border-hairline px-4 py-3 tap text-base font-medium focus:outline-none focus:ring-2 focus:ring-ink/15 focus:border-ink/30">
+            <option value="" disabled selected>Select a destination…</option>
+            {% for code, name in ready_countries if code in free_demo_codes %}
+            <option value="{{ code }}">{{ name }}</option>
+            {% endfor %}
+          </select>
+        </label>
+
+        <div class="mt-6 flex flex-col items-center gap-3">
+          <button type="submit" id="submit-btn"
+                  class="inline-flex items-center justify-center gap-2 rounded-full bg-ink text-paper px-7 py-3.5 tap text-base font-semibold hover:opacity-90 active:opacity-80 transition disabled:opacity-50 disabled:cursor-not-allowed w-full sm:w-auto sm:min-w-[14rem]">
+            <span id="submit-label">Generate briefing</span>
+            <svg id="submit-spinner" class="hidden spin w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="9" stroke-opacity="0.25"/><path d="M21 12a9 9 0 0 0-9-9" />
+            </svg>
+          </button>
+          <label class="inline-flex items-center gap-2.5 text-sm text-subt select-none cursor-pointer tap px-2">
+            <input type="checkbox" id="refresh" class="w-4 h-4 rounded border-hairline text-ink focus:ring-ink/30" />
+            Force refresh
+          </label>
+          <p id="progress-note" class="hidden text-sm text-subt italic">
+            Compiling the destination dossier…
+          </p>
+        </div>
+      </form>
+
+      <div id="error" class="hidden mt-6 rounded-2xl bg-red-50 border border-red-100 text-red-900 px-5 py-4 text-sm leading-relaxed"></div>
+
+    </div>
+  </section>
+
+  <!-- RESULT (populated by JS) ================================== -->
+  <section id="result" class="hidden px-4 sm:px-6 pb-20 max-w-3xl mx-auto"></section>
+
+  <!-- LEGEND ===================================================== -->
+  <section class="px-4 sm:px-6 pt-12 pb-10 bg-tint">
+    <div class="max-w-3xl mx-auto">
+      <h3 class="font-display text-xs sm:text-sm font-semibold uppercase tracking-widest text-subt mb-5 text-center">Severity scale</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3 text-sm text-ink">
+        <div class="grid grid-cols-[7.5rem_1fr] gap-3 items-center"><span class="pill pill-death justify-self-start">Death penalty</span><span class="text-subt">capital risk under actual sentencing</span></div>
+        <div class="grid grid-cols-[7.5rem_1fr] gap-3 items-center"><span class="pill pill-physical-risk justify-self-start">Physical risk</span><span class="text-subt">serious physical hazard (rabies, methanol, accidents)</span></div>
+        <div class="grid grid-cols-[7.5rem_1fr] gap-3 items-center"><span class="pill pill-prison-long justify-self-start">Long prison</span><span class="text-subt">5+ years realistic</span></div>
+        <div class="grid grid-cols-[7.5rem_1fr] gap-3 items-center"><span class="pill pill-prison-short justify-self-start">Short prison</span><span class="text-subt">under 5 years</span></div>
+        <div class="grid grid-cols-[7.5rem_1fr] gap-3 items-center"><span class="pill pill-fine justify-self-start">Fine</span><span class="text-subt">fine, deportation, denied entry</span></div>
+        <div class="grid grid-cols-[7.5rem_1fr] gap-3 items-center"><span class="pill pill-harassment justify-self-start">Harassment</span><span class="text-subt">documented assault/harassment risk</span></div>
+        <div class="grid grid-cols-[7.5rem_1fr] gap-3 items-center"><span class="pill pill-info justify-self-start">Info</span><span class="text-subt">practical info, no risk attached</span></div>
+        <div class="grid grid-cols-[7.5rem_1fr] gap-3 items-center"><span class="pill pill-faux-pas justify-self-start">Faux pas</span><span class="text-subt">social friction, no legal consequence</span></div>
+        <div class="grid grid-cols-[7.5rem_1fr] gap-3 items-center"><span class="pill pill-gotcha justify-self-start">Hidden gotcha</span><span class="text-subt">rule even locals forget</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-tint">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-8 pb-safe text-xs text-subt flex items-baseline justify-between gap-4 flex-wrap border-t border-hairline">
+      <p class="max-w-md leading-relaxed">
+        Guide only — verify legal questions with the destination country's embassy or your
+        government's official travel advisory before you travel. <a href="/about" class="underline hover:text-ink transition">How this is built</a>.
+      </p>
+      <p id="coverage-pill" class="whitespace-nowrap">
+        KB <span id="kb-ready">{{ ready_countries|length }}</span>/{{ all_countries|length }} ready · <span id="kb-cells">{{ total_cells_present }}</span>/{{ total_cells_needed }} cells
+      </p>
+    </div>
+  </footer>
+
+  <!-- TEMPLATES ================================================== -->
+  <template id="item-template">
+    <article class="item item-card px-4 sm:px-5 py-4 fade-in">
+      <div class="flex items-center gap-2 flex-wrap mb-2">
+        <span class="severity-pill pill"></span>
+        <span class="gotcha-pill pill pill-gotcha hidden">Hidden gotcha</span>
+      </div>
+      <h3 class="title font-display subdisplay text-[17px] sm:text-lg font-semibold text-ink leading-snug"></h3>
+      <p class="desc mt-2 text-ink/80 text-[15px] leading-relaxed"></p>
+      <a class="source mt-3 hidden text-xs text-subt hover:text-ink truncate max-w-full inline-flex items-center gap-1.5 transition" target="_blank" rel="noopener noreferrer">
+        <svg class="w-3 h-3 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+        </svg>
+        <span class="source-host truncate"></span>
+      </a>
+    </article>
+  </template>
+
+  <template id="top5-item-template">
+    <li class="flex gap-4 py-3 sm:py-4 border-b border-amber-200/60 last:border-b-0">
+      <span class="top5-num"></span>
+      <div class="flex-1 min-w-0">
+        <div class="flex items-center gap-2 flex-wrap mb-1">
+          <span class="severity-pill pill"></span>
+          <span class="area-tag text-[11px] uppercase tracking-wider text-amber-900/70 font-semibold"></span>
+          <span class="gotcha-pill pill pill-gotcha hidden">Hidden gotcha</span>
+        </div>
+        <h4 class="title font-display subdisplay text-base sm:text-lg font-semibold text-ink leading-snug"></h4>
+        <p class="desc mt-1 text-ink/75 text-sm leading-relaxed"></p>
+      </div>
+    </li>
+  </template>
+
+  <script>
+    const AREAS = {{ areas|tojson }};
+    const AREA_BY_KEY = Object.fromEntries(AREAS.map(a => [a.key, a]));
+
+    /* Section icons — inline SVG, stroked, viewBox 24x24. width/height=100% so they fill their wrapper. */
+    const ICON = {
+      megaphone: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 4.5 3 9v6l7.5 4.5a1 1 0 0 0 1.5-.86V5.36a1 1 0 0 0-1.5-.86Z"/><path d="M16 8.5a4 4 0 0 1 0 7"/><path d="M19 5.5a8 8 0 0 1 0 13"/></svg>',
+      compass:   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-1.8 5.7-5.7 1.8 1.8-5.7 5.7-1.8Z"/></svg>',
+      hanger:    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="6" r="2"/><path d="M12 8v3"/><path d="m12 11-9 5h18l-9-5Z"/></svg>',
+      pill:      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="6" rx="3"/><path d="M12 9v6"/></svg>',
+      chat:      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></svg>',
+      shield:    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>',
+      firstaid:  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M12 8v8M8 12h8"/></svg>',
+    };
+
+    const SECTIONS = [
+      { key: 'what_happens',         title: 'Local women report',          blurb: 'Documented harassment, assault, drink-spiking patterns — sourced.',          iconSvg: ICON.megaphone },
+      { key: 'what_they_do',         title: 'Local women suggest',         blurb: 'Which apps, which neighbourhoods, which protocols.',                          iconSvg: ICON.compass   },
+      { key: 'dress_code',           title: 'Dress code',                  blurb: 'Legal, religious, social — by venue.',                                        iconSvg: ICON.hanger    },
+      { key: 'period_contraception', title: 'Period & contraception',      blurb: 'Brand names, where to buy, prescription rules.',                              iconSvg: ICON.pill      },
+      { key: 'local_attitudes',      title: 'Local attitudes',             blurb: 'How visibly-Western women are read here.',                                    iconSvg: ICON.chat      },
+      { key: 'legal_pitfalls',       title: 'Legal pitfalls',              blurb: 'Drug laws, photo bans, dress laws, prescription import rules.',               iconSvg: ICON.shield    },
+      { key: 'health_medical',       title: 'Health & medical',            blurb: 'Tap water, vaccines, gynaecologist access.',                                  iconSvg: ICON.firstaid  },
+    ];
+
+    const SEV_ORDER = { death: 0, physical_risk: 1, prison_long: 2, prison_short: 3, fine: 4, harassment: 5, info: 6, faux_pas: 7 };
+    const SEV_LABEL = {
+      death:         'Death penalty',
+      physical_risk: 'Physical risk',
+      prison_long:   'Long prison',
+      prison_short:  'Short prison',
+      fine:          'Fine',
+      harassment:    'Harassment',
+      info:          'Info',
+      faux_pas:      'Faux pas',
+    };
+    const SEV_CLASS = {
+      death:         'pill-death',
+      physical_risk: 'pill-physical-risk',
+      prison_long:   'pill-prison-long',
+      prison_short:  'pill-prison-short',
+      fine:          'pill-fine',
+      harassment:    'pill-harassment',
+      info:          'pill-info',
+      faux_pas:      'pill-faux-pas',
+    };
+
+    const form = document.getElementById('briefing-form');
+    const destSelect = document.getElementById('dest-select');
+    const submitBtn = document.getElementById('submit-btn');
+    const submitLabel = document.getElementById('submit-label');
+    const submitSpinner = document.getElementById('submit-spinner');
+    const progressNote = document.getElementById('progress-note');
+    const errorBox = document.getElementById('error');
+    const resultEl = document.getElementById('result');
+    const itemTemplate = document.getElementById('item-template');
+    const top5Template = document.getElementById('top5-item-template');
+    const kbReadyEl = document.getElementById('kb-ready');
+    const kbCellsEl = document.getElementById('kb-cells');
+
+    const PROGRESS_MESSAGES = [
+      'Compiling the destination dossier…',
+      'Cross-checking embassy advisories…',
+      'Surfacing what local women report…',
+      'Ranking by severity…',
+      'Almost done…',
+    ];
+
+    function escapeHtml(s) {
+      return s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+
+    /* Subtly highlight the high-stakes phrases in the summary so the takeaway is
+       scannable at a glance: capital risk (red), time-based imprisonment (bold),
+       deportation / arrest (bold), currency amounts (bold). Single-pass regex with
+       named groups so we never double-wrap. */
+    const STAKES_RE = new RegExp(
+      [
+        '(?<death>\\bdeath penalty\\b|\\bcapital punishment\\b|\\bcapital risk\\b|\\bdeath sentence\\b|\\bexecution\\b)',
+        '(?<years>\\blife imprisonment\\b|\\d+(?:[\\u2013\\-]\\d+)?\\s*years?(?:\\s+(?:imprisonment|in prison|in jail))?)',
+        '(?<crim>\\bimprisonment\\b|\\bdeportation\\b|\\bdeported\\b|\\bdenied entry\\b|\\barrested\\b)',
+        '(?<money>(?:[\\u00a3$\\u20ac\\u00a5])\\s?\\d[\\d,.\\u2013\\- ]*|\\d[\\d,.\\u2013\\- ]*\\s?(?:THB|USD|EUR|GBP|JPY|SGD|AED|CAD|AUD|NZD|CHF|MXN|MYR|VND|HKD|INR|TWD|TRY|EGP|RUB|ZAR|KRW|CNY|RMB|HUF|PLN|CZK|DKK|SEK|NOK|ILS|MAD|SAR))'
+      ].join('|'),
+      'g'
+    );
+
+    function highlightStakes(text) {
+      const escaped = escapeHtml(text);
+      return escaped.replace(STAKES_RE, (m, ...args) => {
+        const groups = args[args.length - 1];
+        if (groups.death) return `<span class="font-semibold text-red-700 not-italic">${m}</span>`;
+        return `<span class="font-semibold text-ink not-italic">${m}</span>`;
+      });
+    }
+
+    function showError(msg) { errorBox.textContent = msg; errorBox.classList.remove('hidden'); }
+    function hideError() { errorBox.classList.add('hidden'); }
+
+    let progressInterval = null;
+    function setLoading(loading) {
+      submitBtn.disabled = loading;
+      submitLabel.textContent = loading ? 'Generating' : 'Generate briefing';
+      submitSpinner.classList.toggle('hidden', !loading);
+      progressNote.classList.toggle('hidden', !loading);
+      if (loading) {
+        let i = 0;
+        progressNote.textContent = PROGRESS_MESSAGES[0];
+        progressInterval = setInterval(() => {
+          i = (i + 1) % PROGRESS_MESSAGES.length;
+          progressNote.textContent = PROGRESS_MESSAGES[i];
+        }, 4000);
+      } else if (progressInterval) {
+        clearInterval(progressInterval);
+        progressInterval = null;
+      }
+    }
+
+    function sortBySeverity(items) {
+      return [...items].sort((a, b) => {
+        const sa = SEV_ORDER[a.severity] ?? 9;
+        const sb = SEV_ORDER[b.severity] ?? 9;
+        if (sa !== sb) return sa - sb;
+        if (a.locals_dont_know !== b.locals_dont_know) return a.locals_dont_know ? -1 : 1;
+        return 0;
+      });
+    }
+
+    /* Top-N highest-stakes items across all sections, tagging each with its source
+       section so the rendered card can label it. */
+    function topFive(by_section) {
+      const all = [];
+      for (const s of by_section || []) {
+        for (const it of (s.items || [])) {
+          all.push({...it, section_key: s.section_key});
+        }
+      }
+      // Exclude pure-info and faux_pas — top-5 is the "must know" panel.
+      const stakes = all.filter(it => it.severity !== 'faux_pas' && it.severity !== 'info');
+      return sortBySeverity(stakes).slice(0, 5);
+    }
+    const SECTION_BY_KEY = Object.fromEntries(SECTIONS.map(s => [s.key, s]));
+
+    function renderItem(item) {
+      const node = itemTemplate.content.firstElementChild.cloneNode(true);
+      const sev = item.severity in SEV_LABEL ? item.severity : 'faux_pas';
+      const pill = node.querySelector('.severity-pill');
+      pill.textContent = SEV_LABEL[sev];
+      pill.classList.add(SEV_CLASS[sev]);
+      if (item.locals_dont_know) node.querySelector('.gotcha-pill').classList.remove('hidden');
+      node.querySelector('.title').textContent = item.title;
+      node.querySelector('.desc').textContent = item.description;
+      if (item.source_url) {
+        const a = node.querySelector('.source');
+        a.href = item.source_url;
+        let label = item.source_org;
+        if (!label) {
+          label = item.source_url;
+          try { label = new URL(item.source_url).hostname.replace(/^www\./, ''); } catch {}
+        }
+        a.querySelector('.source-host').textContent = label;
+        a.classList.remove('hidden');
+      }
+      return node;
+    }
+
+    function renderTop5(items) {
+      if (!items || items.length === 0) return null;
+      const wrap = document.createElement('section');
+      wrap.className = 'mt-12 top5-card';
+
+      const h = document.createElement('h2');
+      h.className = 'font-display display text-2xl sm:text-3xl font-semibold text-ink mb-1';
+      h.textContent = 'Top 5 — must know';
+      wrap.appendChild(h);
+
+      const sub = document.createElement('p');
+      sub.className = 'text-sm text-subt mb-4 sm:mb-5';
+      sub.textContent = 'Highest-stakes items, across all sections.';
+      wrap.appendChild(sub);
+
+      const ol = document.createElement('ol');
+      ol.className = 'list-none';
+      items.forEach((it, i) => {
+        const node = top5Template.content.firstElementChild.cloneNode(true);
+        node.querySelector('.top5-num').textContent = String(i + 1);
+        const sev = it.severity in SEV_LABEL ? it.severity : 'faux_pas';
+        const pill = node.querySelector('.severity-pill');
+        pill.textContent = SEV_LABEL[sev];
+        pill.classList.add(SEV_CLASS[sev]);
+        const secMeta = SECTION_BY_KEY[it.section_key];
+        node.querySelector('.area-tag').textContent = secMeta ? secMeta.title : it.section_key;
+        if (it.locals_dont_know) node.querySelector('.gotcha-pill').classList.remove('hidden');
+        node.querySelector('.title').textContent = it.title;
+        node.querySelector('.desc').textContent = it.description;
+        ol.appendChild(node);
+      });
+      wrap.appendChild(ol);
+      return wrap;
+    }
+
+    function renderSection(sectionKey, items, isFirst) {
+      const meta = SECTION_BY_KEY[sectionKey] || { title: sectionKey, blurb: '' };
+      // Hide empty sections entirely — no value in expanding nothing.
+      if (!items || items.length === 0) return null;
+
+      const wrap = document.createElement('details');
+      wrap.className = 'briefing-section group border-t border-hairline mt-0';
+      if (isFirst) wrap.open = true;
+
+      const summary = document.createElement('summary');
+      summary.className = 'cursor-pointer list-none flex items-start gap-4 py-5 sm:py-6';
+
+      if (meta.iconSvg) {
+        const iconWrap = document.createElement('div');
+        iconWrap.className = 'shrink-0 w-7 h-7 sm:w-8 sm:h-8 text-ink/70 mt-0.5';
+        iconWrap.innerHTML = meta.iconSvg;
+        summary.appendChild(iconWrap);
+      }
+
+      const left = document.createElement('div');
+      left.className = 'flex-1 min-w-0';
+      const h = document.createElement('h2');
+      h.className = 'font-display subdisplay text-2xl sm:text-3xl font-semibold text-ink leading-tight';
+      h.textContent = meta.title;
+      left.appendChild(h);
+      if (meta.blurb) {
+        const b = document.createElement('p');
+        b.className = 'text-sm text-subt mt-1';
+        b.textContent = meta.blurb;
+        left.appendChild(b);
+      }
+      summary.appendChild(left);
+
+      const right = document.createElement('div');
+      right.className = 'flex items-center gap-3 shrink-0 pt-1';
+      const count = document.createElement('span');
+      count.className = 'text-xs font-semibold uppercase tracking-widest text-subt';
+      count.textContent = `${items.length} item${items.length === 1 ? '' : 's'}`;
+      right.appendChild(count);
+      const chev = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      chev.setAttribute('viewBox', '0 0 24 24');
+      chev.setAttribute('fill', 'none');
+      chev.setAttribute('stroke', 'currentColor');
+      chev.setAttribute('stroke-width', '2');
+      chev.setAttribute('class', 'w-5 h-5 text-subt transition-transform duration-200 group-open:rotate-180');
+      chev.innerHTML = '<path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/>';
+      right.appendChild(chev);
+      summary.appendChild(right);
+      wrap.appendChild(summary);
+
+      const sorted = sortBySeverity(items);
+      const grid = document.createElement('div');
+      grid.className = 'space-y-3 pb-6 sm:pb-8';
+      for (const it of sorted) grid.appendChild(renderItem(it));
+      wrap.appendChild(grid);
+      return wrap;
+    }
+
+    function renderBriefing(data) {
+      resultEl.innerHTML = '';
+      resultEl.classList.add('fade-in');
+
+      const head = document.createElement('div');
+      head.className = 'pt-10 sm:pt-12 text-center';
+      const eyebrow = document.createElement('p');
+      eyebrow.className = 'text-[11px] sm:text-xs font-semibold uppercase tracking-widest text-subt mb-3';
+      eyebrow.textContent = `${data.from_cache ? 'cached' : 'fresh'} · ${new Date(data.generated_at * 1000).toLocaleString()}`;
+      head.appendChild(eyebrow);
+      const title = document.createElement('h2');
+      title.className = 'font-display display text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-balance';
+      title.textContent = data.destination_name;
+      head.appendChild(title);
+      resultEl.appendChild(head);
+
+      const sections = data.briefing.by_section || [];
+      const top5 = topFive(sections);
+      const top5Node = renderTop5(top5);
+      if (top5Node) resultEl.appendChild(top5Node);
+
+      const byKey = Object.fromEntries(sections.map(s => [s.section_key, s.items || []]));
+      let firstRendered = true;
+      for (const s of SECTIONS) {
+        const node = renderSection(s.key, byKey[s.key] || [], firstRendered);
+        if (node) {
+          resultEl.appendChild(node);
+          firstRendered = false;
+        }
+      }
+
+      resultEl.classList.remove('hidden');
+      resultEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    async function refreshCoverage() {
+      try {
+        const r2 = await fetch('/api/coverage');
+        if (r2.ok) {
+          const cov = await r2.json();
+          kbCellsEl.textContent = cov.total_cells;
+          kbReadyEl.textContent = cov.countries_complete;
+        }
+        // Refresh the dropdown so newly-precached countries appear without a page reload.
+        const cr = await fetch('/api/cached-countries');
+        if (!cr.ok) return;
+        const { cached } = await cr.json();
+        const currentCodes = Array.from(destSelect.querySelectorAll('option[value]:not([value=""])')).map(o => o.value).sort();
+        const newCodes = cached.map(([c]) => c).sort();
+        if (JSON.stringify(currentCodes) !== JSON.stringify(newCodes)) {
+          const preserved = destSelect.value;
+          destSelect.innerHTML = '';
+          const placeholder = document.createElement('option');
+          placeholder.value = ''; placeholder.disabled = true; placeholder.textContent = 'Select a destination…';
+          destSelect.appendChild(placeholder);
+          for (const [code, name] of cached) {
+            const o = document.createElement('option');
+            o.value = code; o.textContent = name;
+            if (code === preserved) o.selected = true;
+            destSelect.appendChild(o);
+          }
+          if (!preserved) destSelect.value = '';
+        }
+      } catch { /* ignore */ }
+    }
+    // Poll every 30s while the tab is visible; pause when hidden to save mobile battery.
+    let coverageInterval = null;
+    function startCoveragePoll() {
+      if (coverageInterval) return;
+      coverageInterval = setInterval(refreshCoverage, 30000);
+    }
+    function stopCoveragePoll() {
+      if (!coverageInterval) return;
+      clearInterval(coverageInterval); coverageInterval = null;
+    }
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'hidden') stopCoveragePoll();
+      else { refreshCoverage(); startCoveragePoll(); }
+    });
+    startCoveragePoll();
+
+    // Back-to-top button: appears once the user has scrolled past the hero on a long briefing.
+    const backTop = document.createElement('button');
+    backTop.type = 'button';
+    backTop.setAttribute('aria-label', 'Back to top');
+    backTop.className = 'fixed bottom-5 right-5 z-40 hidden tap w-12 h-12 rounded-full bg-ink text-paper shadow-lg flex items-center justify-center hover:opacity-90 active:opacity-80 transition';
+    backTop.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="w-5 h-5"><path d="M6 15l6-6 6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    backTop.addEventListener('click', () => window.scrollTo({top: 0, behavior: 'smooth'}));
+    document.body.appendChild(backTop);
+    function updateBackTop() {
+      if (window.scrollY > 800) backTop.classList.remove('hidden');
+      else backTop.classList.add('hidden');
+    }
+    window.addEventListener('scroll', updateBackTop, { passive: true });
+
+    if (form) {
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        hideError();
+        const destination = destSelect.value;
+        const refresh = document.getElementById('refresh').checked;
+        if (!destination) return;
+        setLoading(true);
+        resultEl.classList.add('hidden');
+        try {
+          const body = { destination, refresh };
+          const res = await fetch('/api/briefing', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(body),
+          });
+          if (!res.ok) {
+            const err = await res.json().catch(() => ({ detail: res.statusText }));
+            showError(err.detail || `HTTP ${res.status}`);
+            return;
+          }
+          renderBriefing(await res.json());
+        } catch (err) {
+          showError(String(err));
+        } finally {
+          setLoading(false);
+        }
+      });
+    }
+  </script>
+</body>
+</html>
